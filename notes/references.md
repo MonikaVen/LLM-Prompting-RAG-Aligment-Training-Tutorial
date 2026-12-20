@@ -12,25 +12,27 @@
 3. Devlin et al., BERT (2019). https://arxiv.org/abs/1810.04805
 4. Brown et al., Language Models are Few-Shot Learners (2020). https://arxiv.org/abs/2005.14165
 5. Lewis et al., Retrieval-Augmented Generation (2020). https://arxiv.org/abs/2005.11401
-6. Wei et al., Chain-of-Thought Prompting (2022). https://arxiv.org/abs/2201.11903
-7. Hu et al., LoRA (2021). https://arxiv.org/abs/2106.09685
-8. Dettmers et al., QLoRA (2023). https://arxiv.org/abs/2305.14314
-9. Jiang et al., Mistral 7B (2023). https://arxiv.org/abs/2310.06825
-10. Groeneveld et al., OLMo (2024). https://arxiv.org/abs/2402.00838
-11. OLMo 2 (2024). https://arxiv.org/abs/2501.00656
-12. Wang et al., Self-Consistency (2023). https://arxiv.org/abs/2203.11171
-13. Yao et al., Tree of Thoughts (2023). https://arxiv.org/abs/2305.10601
-14. Dhuliawala et al., Chain-of-Verification (2023). https://arxiv.org/abs/2309.11495
-15. Hart, Nilsson, and Raphael, A* (1968). https://doi.org/10.1109/TSSC.1968.300136
-16. Kocsis and Szepesvári, MCTS (2006). https://doi.org/10.1007/11871842_29
-17. Nau et al., SHOP2 HTN planning (2003). https://doi.org/10.1613/jair.1141
-18. Yao et al., ReAct (2022). https://arxiv.org/abs/2210.03629
-19. Greshake et al., indirect prompt injection (2023). https://arxiv.org/abs/2302.12173
-20. Rafailov et al., Direct Preference Optimization (2023). https://arxiv.org/abs/2305.18290
-21. Schick et al., Toolformer (2023). https://arxiv.org/abs/2302.04761
-22. Patil et al., Gorilla (2023). https://arxiv.org/abs/2305.15334
-23. Ouyang et al., InstructGPT and RLHF (2022). https://arxiv.org/abs/2203.02155
-24. Rajpurkar et al., SQuAD (2016). https://arxiv.org/abs/1606.05250
+6. Robertson and Zaragoza, The Probabilistic Relevance Framework: BM25 and Beyond (2009). https://doi.org/10.1561/1500000019
+7. Cormack, Clarke, and Buettcher, Reciprocal Rank Fusion (2009). https://doi.org/10.1145/1571941.1572114
+8. Wei et al., Chain-of-Thought Prompting (2022). https://arxiv.org/abs/2201.11903
+9. Hu et al., LoRA (2021). https://arxiv.org/abs/2106.09685
+10. Dettmers et al., QLoRA (2023). https://arxiv.org/abs/2305.14314
+11. Jiang et al., Mistral 7B (2023). https://arxiv.org/abs/2310.06825
+12. Groeneveld et al., OLMo (2024). https://arxiv.org/abs/2402.00838
+13. OLMo 2 (2024). https://arxiv.org/abs/2501.00656
+14. Wang et al., Self-Consistency (2023). https://arxiv.org/abs/2203.11171
+15. Yao et al., Tree of Thoughts (2023). https://arxiv.org/abs/2305.10601
+16. Dhuliawala et al., Chain-of-Verification (2023). https://arxiv.org/abs/2309.11495
+17. Hart, Nilsson, and Raphael, A* (1968). https://doi.org/10.1109/TSSC.1968.300136
+18. Kocsis and Szepesvári, MCTS (2006). https://doi.org/10.1007/11871842_29
+19. Nau et al., SHOP2 HTN planning (2003). https://doi.org/10.1613/jair.1141
+20. Yao et al., ReAct (2022). https://arxiv.org/abs/2210.03629
+21. Greshake et al., indirect prompt injection (2023). https://arxiv.org/abs/2302.12173
+22. Rafailov et al., Direct Preference Optimization (2023). https://arxiv.org/abs/2305.18290
+23. Schick et al., Toolformer (2023). https://arxiv.org/abs/2302.04761
+24. Patil et al., Gorilla (2023). https://arxiv.org/abs/2305.15334
+25. Ouyang et al., InstructGPT and RLHF (2022). https://arxiv.org/abs/2203.02155
+26. Rajpurkar et al., SQuAD (2016). https://arxiv.org/abs/1606.05250
 
 ## Further papers
 

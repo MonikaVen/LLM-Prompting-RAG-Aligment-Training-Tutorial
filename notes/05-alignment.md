@@ -1,6 +1,6 @@
 # Alignment with LoRA and QLoRA
 
-Notebook: [04-Mistral-7B-Align-QLoRA.ipynb](../04-Mistral-7B-Align-QLoRA.ipynb)
+Notebook: [05-Mistral-7B-Align-QLoRA.ipynb](../05-Mistral-7B-Align-QLoRA.ipynb)
 
 ![QLoRA alignment flow](../assets/qlora-flow.svg)
 
@@ -24,11 +24,11 @@ QLoRA loads the frozen base model in 4-bit, then trains LoRA adapters on top. Th
 - RLHF ranks responses, trains a reward model, and updates the policy with reinforcement learning.
 - DPO optimizes preference pairs directly, without a separate reward model.
 
-This notebook uses supervised QLoRA on ViGGO. A short DPO update is in [Preference alignment](11-preference.md).
+This notebook uses supervised QLoRA on ViGGO. A short DPO update is in [Preference alignment](12-preference.md).
 
 Papers:
 
 - LoRA: https://arxiv.org/abs/2106.09685
 - QLoRA: https://arxiv.org/abs/2305.14314
 
-Next: [Building and training a language model](05-training.md)
+Next: [Building and training a language model](06-training.md)

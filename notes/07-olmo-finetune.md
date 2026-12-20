@@ -1,8 +1,8 @@
 # Fine-tune OLMo with SFT, RLHF, and DPO
 
-Notebook: [06-OLMo-Finetune-RLHF-DPO.ipynb](../06-OLMo-Finetune-RLHF-DPO.ipynb)
+Notebook: [07-OLMo-Finetune-RLHF-DPO.ipynb](../07-OLMo-Finetune-RLHF-DPO.ipynb)
 
-Notebook 05 loads OLMo 2 1B and shows the pretraining path. This notebook fine-tunes that model on a question-answer dataset.
+Notebook 06 loads OLMo 2 1B and shows the pretraining path. This notebook fine-tunes that model on a question-answer dataset.
 
 ## The pairs
 
@@ -35,4 +35,4 @@ Papers:
 
 Dataset: https://huggingface.co/datasets/rajpurkar/squad
 
-Next: [A small document agent](07-agents.md)
+Next: [A small document agent](08-agents.md)

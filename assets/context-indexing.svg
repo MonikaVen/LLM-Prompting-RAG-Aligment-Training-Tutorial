@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Context indexing methods</title>
+  <desc id="desc">Split documents into chunks, build a keyword index and an embedding index, then combine, filter, or return a parent passage.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="34" fill="#0f172a" font-size="18" font-weight="700">Context indexing methods</text>
+    <g>
+      <rect x="24" y="62" width="150" height="92" rx="12" fill="#4c1d95"/>
+      <text x="99" y="100" fill="#fff" font-size="14" font-weight="700">Chunk</text>
+      <text x="99" y="122" fill="#ddd6fe" font-size="12">Sentence or window</text>
+    </g>
+    <g>
+      <rect x="198" y="62" width="150" height="92" rx="12" fill="#5b21b6"/>
+      <text x="273" y="100" fill="#fff" font-size="14" font-weight="700">Keyword</text>
+      <text x="273" y="122" fill="#ddd6fe" font-size="12">Inverted index, BM25</text>
+    </g>
+    <g>
+      <rect x="372" y="62" width="150" height="92" rx="12" fill="#1d4ed8"/>
+      <text x="447" y="100" fill="#fff" font-size="14" font-weight="700">Embed</text>
+      <text x="447" y="122" fill="#dbeafe" font-size="12">FAISS cosine search</text>
+    </g>
+    <g>
+      <rect x="546" y="62" width="150" height="92" rx="12" fill="#0f766e"/>
+      <text x="621" y="100" fill="#fff" font-size="14" font-weight="700">Combine</text>
+      <text x="621" y="122" fill="#ccfbf1" font-size="12">Hybrid or filter</text>
+    </g>
+    <g>
+      <rect x="720" y="62" width="156" height="92" rx="12" fill="#9f1239"/>
+      <text x="798" y="100" fill="#fff" font-size="14" font-weight="700">Return</text>
+      <text x="798" y="122" fill="#fecdd3" font-size="12">Child hit, parent text</text>
+    </g>
+    <text x="450" y="190" fill="#64748b" font-size="12">Notebook 04 prints which passage each index ranks first for the same question.</text>
+  </g>
+</svg>

@@ -1,10 +1,10 @@
 # Structured output and tool calls
 
-Notebook: [13-Structured-Tool-Calls.ipynb](../13-Structured-Tool-Calls.ipynb)
+Notebook: [14-Structured-Tool-Calls.ipynb](../14-Structured-Tool-Calls.ipynb)
 
 ![Structured tool calls](../assets/structured-tools.svg)
 
-Notebook 12 checks a tool call written by a script. This notebook asks `Qwen/Qwen2.5-0.5B-Instruct` to write the JSON. The program parses the text and runs a tool only after the schema accepts the object.
+Notebook 13 checks a tool call written by a script. This notebook asks `Qwen/Qwen2.5-0.5B-Instruct` to write the JSON. The program parses the text and runs a tool only after the schema accepts the object.
 
 ## Structured answer
 
@@ -24,4 +24,4 @@ A loose prompt answered `The workshop is hosted in Beijing.` The parser returned
 
 The required format asks for `{"city": null, "supported": false}` when the sources do not name the city. On the CPU run, the model returned that object, and the check accepted it.
 
-Next: [Confirmation and retry](14-confirmation-retry.md)
+Next: [Confirmation and retry](15-confirmation-retry.md)
