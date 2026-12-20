@@ -16,7 +16,7 @@ The margin is the chosen log-probability minus the rejected log-probability, ave
 
 RLHF trains a reward head on the frozen OLMo hidden states. The head learns to score the gold answer above the rejected answer. On the CPU run, the reward accuracy was `7/8`.
 
-The policy update then raises the log-probability of the answer with the higher reward. A KL penalty keeps that update close to the starting model. Only the LoRA weights change. On the CPU run, the margin after RLHF was `8.8495`.
+The policy update then raises the log-probability of the answer with the higher reward. A KL penalty compares the current answer distribution with the starting model and pulls the update back when those distributions move apart. Only the LoRA weights change. On the CPU run, the first KL was `0.0000`, the later KL values stayed below `0.01`, and the margin after RLHF was `8.8491`. The notebook then releases that OLMo copy before it loads the DPO model.
 
 ## DPO
 

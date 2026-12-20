@@ -32,7 +32,7 @@ Notebook 01 stays on CPU and does not load these weights.
 
 Notebooks 02, 03, and 04 load Mistral in 4-bit. The 3.62 GB figure is only the packed weights. Plan on more than 4-bit weight memory: a 16 GB GPU is the practical target for those notebooks. A 8 GB GPU is often too tight once the runtime and generation cache are included.
 
-Notebook 05 loads OLMo 2 1B in float16 on GPU, about 2.97 GB of weights, or in float32 on CPU, about 5.94 GB of system RAM. Notebook 06 fine-tunes that model with a LoRA adapter.
+Notebook 05 loads OLMo 2 1B in float16 on GPU, about 2.97 GB of weights, or in float32 on CPU, about 5.94 GB of system RAM. Notebook 06 fine-tunes that model with a LoRA adapter and keeps one OLMo copy in memory at a time.
 
 ## What to add after the weights
 
