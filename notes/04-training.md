@@ -9,7 +9,8 @@ Pretraining teaches a model to predict the next token on a large text collection
 ## What this notebook does
 
 1. Load `allenai/OLMo-2-0425-1B` and generate a short continuation. One GPU is enough for this step. The model can also load on CPU in float32.
-2. Show the current OLMo-core install and a dry-run training command. Full pretraining is a multi-GPU job.
+2. Stream 8 English Wikipedia articles, tokenize them with the OLMo tokenizer, and read one next-token batch from a `DataLoader`.
+3. Show the current OLMo-core install and a dry-run training command. Full pretraining is a multi-GPU job.
 
 OLMo is useful here because the weights, code, and training details are public.
 
@@ -20,6 +21,10 @@ OLMo is useful here because the weights, code, and training details are public.
 - The Pile: an 800 GB mix of papers, books, Wikipedia, and other sources.
 
 The tokenizer notebook uses a much smaller text, *The Adventures of Tom Sawyer*, so the next-token windows stay easy to inspect.
+
+The OLMo notebook then loads `wikimedia/wikipedia`, config `20231101.en`. It streams 8 articles, builds 1222 windows of 64 tokens, and reads a batch of shape 2 by 64. On the CPU run, the first article was `Anarchism`, and one OLMo forward pass on that batch printed loss `2.7122`. That pass measures the loaded model. It does not update the weights.
+
+Wikipedia dataset: https://huggingface.co/datasets/wikimedia/wikipedia
 
 Papers:
 
