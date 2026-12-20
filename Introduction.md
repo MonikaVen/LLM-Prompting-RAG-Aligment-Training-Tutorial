@@ -1,7 +1,7 @@
 # Introduction
 Large Language Models (LLMs) have dramatically transformed how we process, generate, and interact with natural language in recent years. These models, which are part of the broader field of Natural Language Processing (NLP), represent a significant leap forward in the ability of machines to understand, manipulate, and generate human-like text. LLMs such as GPT-3, BERT, and T5 are widely recognized for their ability to perform a diverse range of language-related tasks, from summarization and text generation to machine translation and answering complex questions.
 
-The power of LLMs stems not only from the sheer volume of data they are trained on but also from their underlying architecture—the Transformer model [1], which revolutionized the way sequence data is processed. These models often contain millions to hundreds of billions of parameters, with some like GPT-4 containing over 1 trillion parameters. These parameters encode relationships between tokens (sub-parts of words) and leverage next-word prediction and masked language modeling for effective learning. LLMs, as part of Generative AI, have emerged as the foundation for a wide range of intelligent applications.
+The power of LLMs stems not only from the sheer volume of data they are trained on but also from their underlying architecture—the Transformer model [1], which revolutionized the way sequence data is processed. These models often contain millions to hundreds of billions of parameters. Parameter counts for closed models such as GPT-4 are not fully public, so treat published size claims with care. These parameters encode relationships between tokens (sub-parts of words) and leverage next-word prediction and masked language modeling for effective learning. LLMs, as part of Generative AI, have emerged as the foundation for a wide range of intelligent applications.
 
 # Natural Language Processing (NLP)
 Natural Language Processing (NLP) is a branch of Artificial Intelligence (AI) focused on enabling machines to understand, interpret, and generate human language. Traditional NLP approaches, such as n-grams and rule-based systems, have evolved into more sophisticated techniques involving deep learning and transformers, leading to better performance in tasks such as translation, text classification, and sentiment analysis.
@@ -45,7 +45,7 @@ The GPT model is designed as an auto-regressive decoder, meaning it predicts one
 
 GPT-3: Introduced in 2020, it consists of 96 transformer layers and 175 billion parameters, making it one of the largest LLMs at the time. It supports tasks such as zero-shot and few-shot learning, where the model can generalize from minimal examples.
 
-GPT-4: A larger and more powerful successor with over 1 trillion parameters, GPT-4 expands its capabilities in generating more nuanced, contextually rich, and longer texts.
+GPT-4: A larger successor that expanded capability on longer, more nuanced generation and multimodal inputs. OpenAI has not published a confirmed parameter count.
 
 https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
 
@@ -146,7 +146,7 @@ Several key libraries were used in building and experimenting with LLMs. These l
 
 PyTorch: An open-source deep learning framework widely used in building LLMs. PyTorch provides tools for automatic differentiation, model parallelism, and GPU acceleration, making it essential for training models like GPT and BERT. It is highly flexible and allows researchers to prototype and iterate on models quickly. Hugging Face Transformers, a popular library for working with pretrained language models, is built on top of PyTorch.
 
-LLamaIndex (GPT Index): LlamaIndex is a data framework that allows seamless integration between external knowledge bases and LLMs. It enhances the model’s ability to search and retrieve relevant information from structured datasets, which can then be used in applications like chatbots, Q&A systems, and research assistants. LlamaIndex helps enable retrieval-augmented generation, improving factual accuracy by using external knowledge sources.
+LlamaIndex: LlamaIndex is a data framework that allows seamless integration between external knowledge bases and LLMs. It enhances the model’s ability to search and retrieve relevant information from structured datasets, which can then be used in applications like chatbots, Q&A systems, and research assistants. LlamaIndex helps enable retrieval-augmented generation, improving factual accuracy by using external knowledge sources.
 
 # Common Open-source LLM Weights
 A wide variety of LLMs are available as open-source projects, making pretrained weights accessible to developers and researchers:
@@ -159,7 +159,13 @@ GPT-J: A large language model with 6 billion parameters, developed by EleutherAI
 
 T5 (Text-to-Text Transfer Transformer): Developed by Google, T5 reformulates all NLP tasks as text-to-text tasks, meaning input and output are always text strings. Pretrained weights for T5 are available in multiple sizes, including small, base, and large.
 
-BLOOM: A 176-billion-parameter open multilingual model developed by BigScience. It was trained to support text generation in over 40 languages and is one of the largest openly available models.
+BLOOM: A 176-billion-parameter open multilingual model developed by BigScience. It was trained to support text generation in over 40 languages.
+
+Mistral 7B: A 7-billion-parameter model family used in this tutorial for prompting, RAG, and QLoRA.
+
+OLMo: Allen AI's fully open language models, with public weights, code, data, and training details. OLMo 2 1B is small enough to load in this tutorial.
+
+Llama and Qwen: Widely used open-weight families. Check each model card for license and access terms before downloading.
 
 # Publicly Available Datasets
 Publicly available datasets are crucial for training and fine-tuning LLMs. Some key datasets include:
@@ -199,6 +205,9 @@ BigScience BLOOM: Contains code and pretrained weights for BLOOM, one of the lar
 To dive deeper into LLMs, transformers, and related technologies, the following books and papers are recommended:
 
 ## Books
+
+- Jurafsky and Martin, *Speech and Language Processing*.
+- Sebastian Raschka, *Build a Large Language Model (From Scratch)*.
 
 ## Papers
 
@@ -259,3 +268,17 @@ URL: https://arxiv.org/abs/2106.09685
 ### [12] QLoRA: Efficient Finetuning of Quantized LLMs (2023) 
 Authors: Dettmers, Lewis, Shleifer, Zettlemoyer: This paper introduces QLoRA, a technique that enables the fine-tuning of large-scale quantized language models on a single GPU.
 URL: https://arxiv.org/abs/2305.14314
+
+### [13] Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (2022)
+Authors: Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, and Zhou
+URL: https://arxiv.org/abs/2201.11903
+
+### [14] Mistral 7B (2023)
+Authors: Jiang, Sablayrolles, Mensch, Bamford, Chaplot, de las Casas, Bressand, Lengyel, Lample, Saulnier, Lavaud, Lachaux, Stock, Le Scao, Lavril, Wang, Lacroix, and Sayed
+URL: https://arxiv.org/abs/2310.06825
+
+### [15] OLMo: Accelerating the Science of Language Models (2024)
+URL: https://arxiv.org/abs/2402.00838
+
+### [16] 2 OLMo 2 Furious (2024)
+URL: https://arxiv.org/abs/2501.00656
