@@ -22,4 +22,4 @@ The printed memory is:
 
 A second failure would print `retry exhausted`.
 
-Next: back to the [introduction](../Introduction.md)
+Next: [Write a transformer that reads equations](13-equation-transformer.md)
