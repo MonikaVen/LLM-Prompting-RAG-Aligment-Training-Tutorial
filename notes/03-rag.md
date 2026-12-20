@@ -11,7 +11,10 @@ This notebook:
 1. Downloads three public ECML PKDD 2024 pages.
 2. Splits the page text into overlapping chunks.
 3. Embeds the chunks and stores them in a FAISS index.
-4. Asks the same question with empty context, then with the retrieved passages.
+4. Scores retrieval before the model answers. On the live evening-events question, the evening-events page was in the top 4. On four fixed passages, embedding search ranked the gold passage `P1` first, and keyword search ranked `P2` first because that passage repeats the question words.
+5. Accepts a citation only when the answer names a retrieved passage id.
+6. Cuts a long prompt to 64 tokens. Keeping the left side dropped the question. Keeping the right side kept the question.
+7. Asks the same question with empty context, then with the retrieved passages.
 
 The retriever finds passages. The generator writes the answer. Grounding the answer in retrieved text reduces invented facts when the question depends on a specific page.
 

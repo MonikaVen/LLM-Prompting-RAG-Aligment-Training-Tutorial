@@ -11,7 +11,7 @@ Read one short page for the notebook you are running. The older long page mixed 
 | [03-Mistral-7B-RAG-Html.ipynb](03-Mistral-7B-RAG-Html.ipynb) | [Retrieval-augmented generation](notes/03-rag.md) |
 | [04-Mistral-7B-Align-QLoRA.ipynb](04-Mistral-7B-Align-QLoRA.ipynb) | [Alignment with LoRA and QLoRA](notes/04-alignment.md) |
 | [05-OLMO-LLM-Training.ipynb](05-OLMO-LLM-Training.ipynb) | [Building and training a language model](notes/05-training.md) |
-| [06-OLMo-Finetune-RLHF-DPO.ipynb](06-OLMo-Finetune-RLHF-DPO.ipynb) | [Fine-tune OLMo with RLHF and DPO](notes/06-olmo-finetune.md) |
+| [06-OLMo-Finetune-RLHF-DPO.ipynb](06-OLMo-Finetune-RLHF-DPO.ipynb) | [Fine-tune OLMo with SFT, RLHF, and DPO](notes/06-olmo-finetune.md) |
 | [07-Agentic-AI.ipynb](07-Agentic-AI.ipynb) | [A small document agent](notes/07-agents.md) |
 | [08-Reasoning-Algorithms.ipynb](08-Reasoning-Algorithms.ipynb) | [Reasoning algorithms](notes/08-reasoning.md) |
 | [09-Planning-Algorithms.ipynb](09-Planning-Algorithms.ipynb) | [Planning algorithms](notes/09-planning.md) |

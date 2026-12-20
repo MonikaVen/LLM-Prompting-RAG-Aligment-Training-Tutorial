@@ -24,6 +24,10 @@ After training, the notebook reads every held-out equation and counts exact matc
 
 The attention cell confirms that future attention is `0.0`. The answer position can attend only to characters already written.
 
+## Checker
+
+The checker computes the gold value and compares it with the generated answer. On the CPU run, the checker accepted `813/896` held-out answers, and it rejected `12+34=` because the model answered `36`. A short reward update used that checker result as the training signal. The held-out checker score after that update was `791/896`. The held-out checker score is the check.
+
 ## Deep learning layers
 
 The notebook then prints the deep learning layers and their parameter counts. On the CPU run the layers were:
