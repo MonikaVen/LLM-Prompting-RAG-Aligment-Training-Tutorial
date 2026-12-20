@@ -42,6 +42,9 @@
 33. DeepSeek-AI, DeepSeek-R1 (2025). https://arxiv.org/abs/2501.12948
 34. DeepSeek-AI, DeepSeek-V3 (2024). https://arxiv.org/abs/2412.19437
 35. GLM Team, ChatGLM / GLM-4 (2024). https://arxiv.org/abs/2406.12793
+36. Assran et al., I-JEPA (2023). https://arxiv.org/abs/2301.08243
+37. Bardes et al., V-JEPA (2024). https://arxiv.org/abs/2404.08471
+38. Assran et al., V-JEPA 2 (2025). https://arxiv.org/abs/2506.09985
 
 ## Further papers
 
@@ -67,6 +70,7 @@
 - Notebook 16 trains on generated equations and on `donoway/deepmind-math-arithmetic`.
 - Notebook 17 trains on `donoway/deepmind-math-arithmetic`, `camel-ai/physics`, and `common-pile/arxiv_abstracts`.
 - Notebook 19 streams FineWeb-Edu, Wikipedia, OpenWebMath, CodeSearchNet, Dolly, UltraChat, UltraFeedback, GSM8K, MATH-500, and MMLU. These are public stand-ins. They are not the unpublished DeepSeek, GLM, or Qwen pretraining mixes.
+- Notebook 20 trains on generated 8 by 8 grid frames and does not download a dataset.
 
 Dataset links:
 

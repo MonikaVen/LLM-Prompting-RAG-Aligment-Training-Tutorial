@@ -18,7 +18,7 @@ Monte Carlo tree search runs a fixed number of simulations. Each simulation sele
 
 A hierarchical task network decomposes `deliver` into primitive actions. The first method whose preconditions hold is tried first. If `road(A,C)` is open, that method is `load`, `driveAC`, `unloadC`. Replanning marks `driveAC` as blocked and searches again. The remaining plan is `load`, `driveAB`, `unloadB`. The notebook then runs the plan and checks that the package is at B.
 
-The later notebook [Efficient goal seeking](18-goal-seeking.md) compares cheaper searches on this same grid, splits the goal into subgoals, and replans after a drive fails.
+The later notebook [Efficient goal seeking](18-goal-seeking.md) compares cheaper searches on this same grid, splits the goal into subgoals, and replans after a drive fails. Notebook 20 plans in a learned latent space instead of on the named grid cells.
 
 Papers:
 
