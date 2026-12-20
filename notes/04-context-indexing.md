@@ -54,7 +54,7 @@ The summary index stores the first sentence of each document. On this question, 
 
 ## Late interaction
 
-Late interaction compares each query token with each document token and averages the best matches. The ranking was `D1`, `D2`, `D4`, `D3`. The `D1` score was `9.3186`. That score is an average of token matches, so it is not a cosine similarity between two passage vectors.
+Late interaction compares each query token with each document token and averages the best matches. Each token vector is divided by its length before the match. The ranking was `D1`, `D2`, `D4`, `D3`. The `D1` score was `0.7273`. That score is an average of token matches, so it is not a cosine similarity between two passage vectors.
 
 Paper: https://arxiv.org/abs/2004.12832
 

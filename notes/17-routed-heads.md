@@ -18,9 +18,9 @@ Every 8th shuffled string is held out. The CPU run used `488` training strings a
 
 ## The router and the three heads
 
-The model has shared embeddings and 2 causal blocks. A router reads the mean hidden state and predicts math, physics, or language. Three output heads predict the next character. The model has `120003` parameters.
+The model has shared embeddings and 2 causal blocks. A router reads the mean hidden state of the unpadded characters and predicts math, physics, or language. Three output heads predict the next character. The model has `120003` parameters.
 
-Training runs for 240 steps. On the CPU run, the loss was `14.0261` at step 0, `1.7064` at step 160, and `3.8874` at step 239. The last step loss rose. The held-out router score was `68/70`. The held-out next-character score, using the head chosen by the router, was `1429/3202`.
+Training runs for 240 steps. On the CPU run, the loss was `13.9757` at step 0, `1.7024` at step 160, and `3.8265` at step 239. The last step loss rose. The held-out router score was `66/70`. The held-out next-character score, using the head chosen by the router, was `1454/3202`.
 
 One held-out math string was routed to the math head. One held-out physics string was routed to the physics head. One held-out arXiv string was routed to the language head.
 
@@ -28,7 +28,7 @@ One held-out math string was routed to the math head. One held-out physics strin
 
 The physics cell takes a window from a physics question that contains digits and operators. On the CPU run, that window was `by the wave function $\psi(x)=3x(x-1)$ in the interval $x=0$ t`. The quantity characters were `310`. The operators were `=-=`.
 
-The router chose the physics head. Head 2 placed the largest attention on the quantity characters, `0.0344`. Head 3 placed the largest attention on the operators, `0.1611`. The quantity head and the operator head are attention heads in the shared layers. The output head is the physics head chosen by the router.
+The router chose the language head for this window. Head 3 placed the largest attention on the quantity characters, `0.0214`, and the largest attention on the operators, `0.1824`. The quantity head and the operator head are attention heads in the shared layers. The held-out physics question in the previous cell was still routed to the physics head.
 
 Datasets:
 
