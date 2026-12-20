@@ -36,4 +36,4 @@ Papers:
 - V-JEPA: https://arxiv.org/abs/2404.08471
 - V-JEPA 2: https://arxiv.org/abs/2506.09985
 
-Next: back to the [introduction](../Introduction.md)
+Next: [Math, language, and business heads](21-business-heads.md)
