@@ -1,4 +1,19 @@
 # Introduction
+
+Use this page as the reading companion to the notebooks. Start with the transformer sketch, then jump to the section that matches the notebook you are running.
+
+## Contents
+
+- [Natural Language Processing](#natural-language-processing-nlp)
+- [Transformer architecture](#introduction-to-transformer-architecture)
+- [Building an LLM](#building-an-llm)
+- [Finetuning](#finetuning-an-llm)
+- [RAG](#retrieval-augmented-generation-with-llm)
+- [Agentic AI](#agentic-ai)
+- [Further study](#resources-for-further-study)
+
+![From tokens to the next token](assets/transformer-stack.svg)
+
 Large Language Models (LLMs) have dramatically transformed how we process, generate, and interact with natural language in recent years. These models, which are part of the broader field of Natural Language Processing (NLP), represent a significant leap forward in the ability of machines to understand, manipulate, and generate human-like text. LLMs such as GPT-3, BERT, and T5 are widely recognized for their ability to perform a diverse range of language-related tasks, from summarization and text generation to machine translation and answering complex questions.
 
 The power of LLMs stems not only from the sheer volume of data they are trained on but also from their underlying architecture—the Transformer model [1], which revolutionized the way sequence data is processed. These models often contain millions to hundreds of billions of parameters. Parameter counts for closed models such as GPT-4 are not fully public, so treat published size claims with care. These parameters encode relationships between tokens (sub-parts of words) and leverage next-word prediction and masked language modeling for effective learning. LLMs, as part of Generative AI, have emerged as the foundation for a wide range of intelligent applications.
@@ -35,7 +50,9 @@ BERT is a transformer-based model that only uses the encoder stack. It is traine
 
 BERT-base: 12 encoder layers, 110 million parameters.
 BERT-large: 24 encoder layers, 340 million parameters.
-GPT - Generative Pretrained Transformer
+
+# GPT - Generative Pretrained Transformer
+
 GPT models are auto-regressive transformers that only use the decoder part of the transformer architecture. They generate text one word at a time by predicting the next word in the sequence based on previous inputs. This form of self-supervised learning enables the model to handle diverse tasks such as text completion, summarization, and dialogue generation.
 
 https://arxiv.org/abs/1810.04805
@@ -123,12 +140,18 @@ Paper: LoRA: Low-Rank Adaptation of Large Language Models (2021) by Hu et al.
 arXiv link: 2106.09685
 
 ### QLoRA (Quantized LoRA)
+
+![QLoRA alignment flow](assets/qlora-flow.svg)
+
 Summary: QLoRA extends LoRA by allowing efficient fine-tuning of quantized models. It uses 4-bit quantization to compress the model’s weights and then applies LoRA to perform fine-tuning. This method significantly reduces memory requirements, allowing LLMs with billions of parameters to be fine-tuned on a single GPU.
 Applications: QLoRA is ideal for developers who want to fine-tune very large models (e.g., GPT-3, LLaMA) on resource-constrained hardware while maintaining high accuracy.
 Paper: QLoRA: Efficient Finetuning of Quantized LLMs (2023) by Dettmers et al.
 arXiv link: 2305.14314
 
 # Retrieval Augmented Generation with LLM
+
+![RAG retrieval flow](assets/rag-flow.svg)
+
 Retrieval-Augmented Generation (RAG) combines the strengths of retrieval-based models and generative models. Traditional LLMs generate responses based solely on the data they were trained on. However, in retrieval-augmented systems, the model first retrieves relevant information from external sources (e.g., a document database, the web) and then incorporates that information into the generation process.
 
 The retrieval mechanism helps LLMs provide more accurate, up-to-date, and contextually rich answers, especially for factual or knowledge-intensive queries. For instance, in applications like search engines, customer support bots, or knowledge assistants, the model retrieves related documents from a large corpus, processes them, and generates a context-aware answer.
@@ -177,6 +200,9 @@ Common Crawl: A dataset that provides snapshots of the web. It includes petabyte
 The Pile: Developed by EleutherAI, The Pile is an 800GB dataset that aggregates text from sources like PubMed, Wikipedia, arXiv, and books, designed for training LLMs.
 
 # Agentic AI
+
+![Document agent router](assets/agent-router.svg)
+
 Agentic AI refers to AI systems that can operate autonomously and perform goal-oriented actions based on external stimuli and contextual information. These systems have some level of decision-making ability and can interact with users, environments, or other systems to achieve specific outcomes.
 
 For example, in an Agentic AI-based personal assistant, the system might autonomously schedule meetings, send emails, and carry out other tasks based on user instructions. In the context of LLMs, agentic AI refers to integrating the model with real-time feedback loops and decision-making frameworks, allowing it to adapt and take actions without explicit user commands.

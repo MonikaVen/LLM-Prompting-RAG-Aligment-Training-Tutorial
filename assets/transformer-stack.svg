@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-labelledby="title desc">
+  <title id="title">Transformer building blocks</title>
+  <desc id="desc">Tokens become embeddings, pass through attention and feed-forward layers, and produce next-token scores.</desc>
+  <rect width="860" height="250" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="430" y="34" fill="#0f172a" font-size="18" font-weight="700">From tokens to the next token</text>
+    <rect x="24" y="78" width="140" height="96" rx="12" fill="#4c1d95"/>
+    <text x="94" y="118" fill="#fff" font-size="14" font-weight="700">Tokens</text>
+    <text x="94" y="140" fill="#ddd6fe" font-size="12">Text to IDs</text>
+
+    <rect x="196" y="78" width="140" height="96" rx="12" fill="#5b21b6"/>
+    <text x="266" y="118" fill="#fff" font-size="14" font-weight="700">Embeddings</text>
+    <text x="266" y="140" fill="#ddd6fe" font-size="12">Token + position</text>
+
+    <rect x="368" y="78" width="150" height="96" rx="12" fill="#2563eb"/>
+    <text x="443" y="118" fill="#fff" font-size="14" font-weight="700">Attention</text>
+    <text x="443" y="140" fill="#dbeafe" font-size="12">Which tokens matter</text>
+
+    <rect x="550" y="78" width="140" height="96" rx="12" fill="#0f766e"/>
+    <text x="620" y="118" fill="#fff" font-size="14" font-weight="700">Feed-forward</text>
+    <text x="620" y="140" fill="#ccfbf1" font-size="12">Per-token transform</text>
+
+    <rect x="722" y="78" width="114" height="96" rx="12" fill="#0f172a"/>
+    <text x="779" y="118" fill="#fff" font-size="14" font-weight="700">Scores</text>
+    <text x="779" y="140" fill="#cbd5e1" font-size="12">Next token</text>
+
+    <g fill="none" stroke="#64748b" stroke-width="2">
+      <path d="M164 126h32"/>
+      <path d="M336 126h32"/>
+      <path d="M518 126h32"/>
+      <path d="M690 126h32"/>
+    </g>
+    <text x="430" y="214" fill="#64748b" font-size="12">GPT-style models repeat the attention and feed-forward block many times.</text>
+  </g>
+</svg>
