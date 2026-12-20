@@ -1,6 +1,6 @@
 # Introduction
 
-Read one short page for the notebook you are running. The older long page mixed history, methods, datasets, and papers in one scroll.
+Read one short page for the notebook you are running. Setup, the notebook order, and the GPU or CPU note for each file are in [README.md](README.md).
 
 ## Notebook pages
 

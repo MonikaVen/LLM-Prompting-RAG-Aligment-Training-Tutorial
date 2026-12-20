@@ -36,4 +36,8 @@ Datasets:
 - https://huggingface.co/datasets/camel-ai/physics
 - https://huggingface.co/datasets/common-pile/arxiv_abstracts
 
+Math paper: https://arxiv.org/abs/1904.01557
+
+Transformer paper: https://arxiv.org/abs/1706.03762
+
 Next: back to the [introduction](../Introduction.md)

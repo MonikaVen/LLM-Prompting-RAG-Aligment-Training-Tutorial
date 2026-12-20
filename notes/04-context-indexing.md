@@ -4,7 +4,7 @@ Notebook: [04-Context-Indexing.ipynb](../04-Context-Indexing.ipynb)
 
 ![Context indexing methods](../assets/context-indexing.svg)
 
-Notebook 03 retrieves passages and then asks a model to answer. The answer can only use a passage that the index can find. This notebook builds that index and compares the methods that decide what a search can return. The later cells add semantic chunks, a summary index, a hierarchical search, late interaction, a learned sparse index, and query rewriting.
+Notebook 03 retrieves passages and then asks a model to answer. The answer can only use a passage that the index can find. This notebook builds that index and compares the methods that decide what a search can return. The later cells add semantic chunks, a summary index, a hierarchical search, late interaction, a learned sparse index, and query rewriting. Notebook 03 uses one chunk size and one embedding index. This page records the ranking each method printed for the same question.
 
 ## Chunks
 

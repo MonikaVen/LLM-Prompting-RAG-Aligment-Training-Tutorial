@@ -6,6 +6,8 @@ Notebook: [05-Mistral-7B-Align-QLoRA.ipynb](../05-Mistral-7B-Align-QLoRA.ipynb)
 
 Finetuning continues training on a narrower dataset so the model follows a task. This notebook aligns `mistralai/Mistral-7B-v0.3` to the ViGGO task: turn a target sentence into a meaning representation.
 
+The notebook loads the official ViGGO parquet files. The train split has `5103` rows, the validation split has `714` rows, and the test split has `1083` rows. Dataset: https://huggingface.co/datasets/GEM/viggo
+
 ## Why not update every weight
 
 A full finetune stores gradients and optimizer state for every parameter. For a 7B model that memory is much larger than the weights alone. See [How much GPU VRAM do I really need?](gpu-vram.md).

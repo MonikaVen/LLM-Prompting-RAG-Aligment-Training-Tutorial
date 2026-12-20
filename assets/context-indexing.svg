@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
   <title id="title">Context indexing methods</title>
-  <desc id="desc">Split documents into chunks, build a keyword index and an embedding index, then combine, filter, or return a parent passage.</desc>
+  <desc id="desc">Split documents into chunks, build a keyword index and an embedding index, then combine, filter, return a parent passage, rank summaries, compare token matches, or rewrite the question.</desc>
   <rect width="900" height="220" rx="16" fill="#f8fafc"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
     <text x="450" y="34" fill="#0f172a" font-size="18" font-weight="700">Context indexing methods</text>

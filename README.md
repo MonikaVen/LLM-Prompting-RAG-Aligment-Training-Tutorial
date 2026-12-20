@@ -17,7 +17,7 @@ Work through the notebooks in order. Notebooks 01, 04, 07, and 09-17 run on CPU.
 | 01 | [01-Tokenizer-Use.ipynb](01-Tokenizer-Use.ipynb) | Turn text into token IDs, sliding windows, and embeddings | CPU |
 | 02 | [02-Mistral-7B-Effective-Prompt.ipynb](02-Mistral-7B-Effective-Prompt.ipynb) | Compare a plain prompt, instruction tags, and chain-of-thought | GPU |
 | 03 | [03-Mistral-7B-RAG-Html.ipynb](03-Mistral-7B-RAG-Html.ipynb) | Retrieve passages, score the retrieval, check citations, and watch the context window | GPU |
-| 04 | [04-Context-Indexing.ipynb](04-Context-Indexing.ipynb) | Compare chunking, keyword search, embeddings, hybrid ranking, filters, summaries, and late interaction | CPU |
+| 04 | [04-Context-Indexing.ipynb](04-Context-Indexing.ipynb) | Compare chunking, keyword search, embeddings, hybrid ranking, filters, summaries, late interaction, a learned sparse index, and query rewriting | CPU |
 | 05 | [05-Mistral-7B-Align-QLoRA.ipynb](05-Mistral-7B-Align-QLoRA.ipynb) | Align Mistral 7B to the ViGGO task with QLoRA | GPU, longer run |
 | 06 | [06-OLMO-LLM-Training.ipynb](06-OLMO-LLM-Training.ipynb) | Load OLMo 2 1B, build a Wikipedia data loader, and score held-out perplexity | GPU for generation |
 | 07 | [07-OLMo-Finetune-RLHF-DPO.ipynb](07-OLMo-Finetune-RLHF-DPO.ipynb) | Fine-tune OLMo on SQuAD with supervised learning, RLHF, and DPO | CPU |
@@ -32,7 +32,7 @@ Work through the notebooks in order. Notebooks 01, 04, 07, and 09-17 run on CPU.
 | 16 | [16-Equation-Transformer.ipynb](16-Equation-Transformer.ipynb) | Write a transformer, train it on equations, and score a checker-based reward update | CPU |
 | 17 | [17-Math-Physics-Language-Heads.ipynb](17-Math-Physics-Language-Heads.ipynb) | Route math, physics, and arXiv inputs to separate heads and inspect quantity and operator attention | CPU |
 
-Open a notebook in Colab from the badge at the top of that notebook. Use a GPU runtime for notebooks 02, 03, 05, and 06.
+Open a notebook in Colab from the badge at the top of that notebook. Those badges open the files on `main`. Use a GPU runtime for notebooks 02, 03, 05, and 06.
 
 Each code cell is preceded by an explanation of what that cell does, what it prints, and what a failed run looks like. Each notebook also shows an expected first result under that result cell. Matching background notes are in [Introduction.md](Introduction.md).
 
@@ -104,7 +104,24 @@ Copy `.env.example` to `.env` if you want local environment variables.
 - QLoRA: https://arxiv.org/abs/2305.14314
 - OLMo: https://arxiv.org/abs/2402.00838
 - OLMo 2: https://arxiv.org/abs/2501.00656
+- Attention: https://arxiv.org/abs/1706.03762
+- DeepMind mathematics: https://arxiv.org/abs/1904.01557
+- ColBERT: https://arxiv.org/abs/2004.12832
+- SPLADE: https://arxiv.org/abs/2107.05720
+- RAPTOR: https://arxiv.org/abs/2401.18059
 
 ## Data
 
-`pg74.txt` is the Project Gutenberg text of *The Adventures of Tom Sawyer*, used by the tokenizer notebook.
+| Source | Used by |
+| --- | --- |
+| `pg74.txt`, *The Adventures of Tom Sawyer* | Notebook 01 |
+| ECML PKDD 2024 pages | Notebook 03 |
+| Four fixed conference passages | Notebook 04 |
+| `GEM/viggo` parquet files | Notebook 05 |
+| `wikimedia/wikipedia`, `20231101.en` | Notebook 06 |
+| `rajpurkar/squad` | Notebook 07 |
+| `donoway/deepmind-math-arithmetic` | Notebooks 16 and 17 |
+| `camel-ai/physics` | Notebook 17 |
+| `common-pile/arxiv_abstracts` | Notebook 17 |
+
+The full paper and dataset list is in [notes/references.md](notes/references.md).

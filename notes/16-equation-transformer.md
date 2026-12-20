@@ -4,7 +4,7 @@ Notebook: [16-Equation-Transformer.ipynb](../16-Equation-Transformer.ipynb)
 
 ![Equation transformer](../assets/equation-transformer.svg)
 
-Notebook 01 stops at token IDs and embedding shapes. This notebook writes a small decoder transformer and trains it to read mathematical equations. No pretrained weights are loaded.
+Notebook 01 stops at token IDs and embedding shapes. This notebook writes a small decoder transformer and trains it to read mathematical equations. No pretrained weights are loaded. Notebook 17 adds a router and separate math, physics, and language heads.
 
 ## The equations
 

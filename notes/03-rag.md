@@ -18,7 +18,7 @@ This notebook:
 
 The retriever finds passages. The generator writes the answer. Grounding the answer in retrieved text reduces invented facts when the question depends on a specific page.
 
-Notebook 04 compares the index methods behind that retrieval step: sentence chunks, fixed windows, BM25, embeddings, hybrid ranking, a metadata filter, and a parent-child index.
+Notebook 04 compares the index methods behind that retrieval step: sentence chunks, fixed windows, BM25, embeddings, hybrid ranking, a metadata filter, a parent-child index, semantic chunks, a summary index, hierarchical search, late interaction, a learned sparse index, and query rewriting.
 
 Paper: https://arxiv.org/abs/2005.11401
 

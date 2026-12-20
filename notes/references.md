@@ -36,6 +36,7 @@
 27. Khattab and Zaharia, ColBERT (2020). https://arxiv.org/abs/2004.12832
 28. Formal et al., SPLADE (2021). https://arxiv.org/abs/2107.05720
 29. Sarthi et al., RAPTOR (2024). https://arxiv.org/abs/2401.18059
+30. Saxton et al., Analysing Mathematical Reasoning Abilities of Neural Models (2019). https://arxiv.org/abs/1904.01557
 
 ## Further papers
 
@@ -49,9 +50,25 @@
 ## Open weights and datasets
 
 - GPT-2, BERT, GPT-J, T5, BLOOM, OPT, and FLAN-T5 are earlier public checkpoints.
-- Mistral 7B, OLMo 2 1B, and Qwen2.5 0.5B Instruct are the models loaded in this tutorial.
+- Mistral 7B, OLMo 2 1B, Qwen2.5 0.5B Instruct, and `sentence-transformers/all-mpnet-base-v2` are the models loaded in this tutorial.
+- Notebooks 16 and 17 train small transformers from scratch and do not load those checkpoints.
 - Llama and Qwen are widely used open-weight families. Check the model card for license and access terms.
 - Dolma, Common Crawl, and The Pile are common pretraining sources.
-- SQuAD is the question-answer dataset used by the OLMo fine-tuning notebook.
+- `pg74.txt` is the Project Gutenberg text used by notebook 01.
+- Notebook 03 retrieves three public ECML PKDD 2024 pages.
+- Notebook 05 aligns Mistral to ViGGO. The notebook loads the official parquet files for `GEM/viggo`.
+- Notebook 06 streams `wikimedia/wikipedia`, config `20231101.en`.
+- Notebook 07 fine-tunes OLMo on `rajpurkar/squad`.
+- Notebook 16 trains on generated equations and on `donoway/deepmind-math-arithmetic`.
+- Notebook 17 trains on `donoway/deepmind-math-arithmetic`, `camel-ai/physics`, and `common-pile/arxiv_abstracts`.
+
+Dataset links:
+
+- ViGGO: https://huggingface.co/datasets/GEM/viggo
+- Wikipedia: https://huggingface.co/datasets/wikimedia/wikipedia
+- SQuAD: https://huggingface.co/datasets/rajpurkar/squad
+- DeepMind arithmetic: https://huggingface.co/datasets/donoway/deepmind-math-arithmetic
+- CAMEL physics: https://huggingface.co/datasets/camel-ai/physics
+- arXiv abstracts: https://huggingface.co/datasets/common-pile/arxiv_abstracts
 
 Back to the [introduction](../Introduction.md)
