@@ -6,6 +6,7 @@ __pycache__/
 wandb/
 logs/
 mistral-viggo-finetune/
+olmo-sft-adapter/
 outputs/
 models/
 data/*.pdf

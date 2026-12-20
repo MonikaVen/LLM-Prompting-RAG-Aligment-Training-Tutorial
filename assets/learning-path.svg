@@ -19,7 +19,7 @@
       <rect x="496" y="24" width="210" height="100" rx="12" fill="#6d28d9"/>
       <text x="601" y="58" fill="#ede9fe" font-size="12">03</text>
       <text x="601" y="80" fill="#ffffff" font-size="15" font-weight="700">Retrieve</text>
-      <text x="601" y="100" fill="#ede9fe" font-size="11">RAG from pages</text>
+      <text x="601" y="100" fill="#ede9fe" font-size="11">Score and cite</text>
     </g>
     <g>
       <rect x="730" y="24" width="222" height="100" rx="12" fill="#7c3aed"/>
@@ -31,13 +31,13 @@
       <rect x="28" y="148" width="210" height="100" rx="12" fill="#2563eb"/>
       <text x="133" y="182" fill="#dbeafe" font-size="12">05</text>
       <text x="133" y="204" fill="#ffffff" font-size="15" font-weight="700">Train</text>
-      <text x="133" y="224" fill="#dbeafe" font-size="11">OLMo path</text>
+      <text x="133" y="224" fill="#dbeafe" font-size="11">Held-out perplexity</text>
     </g>
     <g>
       <rect x="262" y="148" width="210" height="100" rx="12" fill="#1d4ed8"/>
       <text x="367" y="182" fill="#dbeafe" font-size="12">06</text>
       <text x="367" y="204" fill="#ffffff" font-size="15" font-weight="700">Fine-tune</text>
-      <text x="367" y="224" fill="#dbeafe" font-size="11">RLHF and DPO</text>
+      <text x="367" y="224" fill="#dbeafe" font-size="11">SFT, RLHF, DPO</text>
     </g>
     <g>
       <rect x="496" y="148" width="210" height="100" rx="12" fill="#0f766e"/>

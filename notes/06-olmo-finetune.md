@@ -1,4 +1,4 @@
-# Fine-tune OLMo with RLHF and DPO
+# Fine-tune OLMo with SFT, RLHF, and DPO
 
 Notebook: [06-OLMo-Finetune-RLHF-DPO.ipynb](../06-OLMo-Finetune-RLHF-DPO.ipynb)
 
@@ -12,15 +12,19 @@ The first pair asks whom the Virgin Mary allegedly appeared to in 1858. The chos
 
 The margin is the chosen log-probability minus the rejected log-probability, averaged over the 8 pairs. On the CPU run, the starting margin was `8.4646`.
 
+## Supervised fine-tuning
+
+Supervised fine-tuning trains the LoRA adapter on the gold answers. The prompt tokens are ignored in the loss. On the CPU run, the margin after supervised fine-tuning was `8.9857`. The notebook saves that adapter before RLHF.
+
 ## RLHF
 
 RLHF trains a reward head on the frozen OLMo hidden states. The head learns to score the gold answer above the rejected answer. On the CPU run, the reward accuracy was `7/8`.
 
-The policy update then raises the log-probability of the answer with the higher reward. A KL penalty compares the current answer distribution with the starting model and pulls the update back when those distributions move apart. Only the LoRA weights change. On the CPU run, the first KL was `0.0000`, the later KL values stayed below `0.01`, and the margin after RLHF was `8.8491`. The notebook then releases that OLMo copy before it loads the DPO model.
+The policy update then raises the log-probability of the answer with the higher reward. A KL penalty compares the current answer distribution with the supervised model and pulls the update back when those distributions move apart. Only the LoRA weights change. On the CPU run, the first KL was `0.0000`, the later KL values stayed below `0.03`, and the margin after RLHF was `9.6357`. The notebook then releases that OLMo copy before it loads the DPO model.
 
 ## DPO
 
-DPO starts from a fresh LoRA adapter on the same OLMo weights. It uses the same SQuAD pairs and compares the current margin with the starting margin. On the CPU run, the DPO margin rose from `8.4646` to `9.0425`.
+DPO starts from the saved supervised adapter. It uses the same SQuAD pairs and compares the current margin with the supervised margin. On the CPU run, the DPO margin rose from `8.9857` to `9.9361`.
 
 Both runs are short demonstrations. A full fine-tune uses the rest of the question-answer dataset and more steps.
 
