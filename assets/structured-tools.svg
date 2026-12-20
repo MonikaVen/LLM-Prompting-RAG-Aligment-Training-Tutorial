@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Structured tool calls</title>
+  <desc id="desc">The model writes JSON. The program parses the object, checks the schema, and runs a tool only after the check passes.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="36" fill="#0f172a" font-size="18" font-weight="700">Write JSON, parse it, then run the tool</text>
+    <g>
+      <rect x="28" y="68" width="190" height="112" rx="12" fill="#4c1d95"/>
+      <text x="123" y="112" fill="#fff" font-size="15" font-weight="700">Model</text>
+      <text x="123" y="136" fill="#ddd6fe" font-size="12">Writes a JSON object</text>
+    </g>
+    <g>
+      <rect x="246" y="68" width="190" height="112" rx="12" fill="#2563eb"/>
+      <text x="341" y="112" fill="#fff" font-size="15" font-weight="700">Parse</text>
+      <text x="341" y="136" fill="#dbeafe" font-size="12">Reject non-JSON text</text>
+    </g>
+    <g>
+      <rect x="464" y="68" width="190" height="112" rx="12" fill="#0f766e"/>
+      <text x="559" y="112" fill="#fff" font-size="15" font-weight="700">Schema</text>
+      <text x="559" y="136" fill="#ccfbf1" font-size="12">Check keys and types</text>
+    </g>
+    <g>
+      <rect x="682" y="68" width="190" height="112" rx="12" fill="#b45309"/>
+      <text x="777" y="112" fill="#fff" font-size="15" font-weight="700">Act</text>
+      <text x="777" y="136" fill="#ffedd5" font-size="12">Lookup or unsupported</text>
+    </g>
+  </g>
+</svg>

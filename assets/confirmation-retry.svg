@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Confirmation and retry</title>
+  <desc id="desc">A send waits for confirmation. A tool error is stored in memory, and the agent retries once.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="36" fill="#0f172a" font-size="18" font-weight="700">Confirm a send, then retry one error</text>
+    <g>
+      <rect x="28" y="68" width="190" height="112" rx="12" fill="#9f1239"/>
+      <text x="123" y="112" fill="#fff" font-size="15" font-weight="700">Hold</text>
+      <text x="123" y="136" fill="#fecdd3" font-size="12">Send waits for yes</text>
+    </g>
+    <g>
+      <rect x="246" y="68" width="190" height="112" rx="12" fill="#1d4ed8"/>
+      <text x="341" y="112" fill="#fff" font-size="15" font-weight="700">Confirm</text>
+      <text x="341" y="136" fill="#dbeafe" font-size="12">Then deliver the text</text>
+    </g>
+    <g>
+      <rect x="464" y="68" width="190" height="112" rx="12" fill="#b45309"/>
+      <text x="559" y="112" fill="#fff" font-size="15" font-weight="700">Error</text>
+      <text x="559" y="136" fill="#ffedd5" font-size="12">Store the failure</text>
+    </g>
+    <g>
+      <rect x="682" y="68" width="190" height="112" rx="12" fill="#115e59"/>
+      <text x="777" y="112" fill="#fff" font-size="15" font-weight="700">Retry</text>
+      <text x="777" y="136" fill="#ccfbf1" font-size="12">One more lookup</text>
+    </g>
+  </g>
+</svg>
