@@ -14,6 +14,9 @@ Read one short page for the notebook you are running. The older long page mixed 
 | [5-Agentic-AI.ipynb](5-Agentic-AI.ipynb) | [A small document agent](notes/05-agents.md) |
 | [6-Reasoning-Algorithms.ipynb](6-Reasoning-Algorithms.ipynb) | [Reasoning algorithms](notes/06-reasoning.md) |
 | [7-Planning-Algorithms.ipynb](7-Planning-Algorithms.ipynb) | [Planning algorithms](notes/07-planning.md) |
+| [8-Generation-And-Evaluation.ipynb](8-Generation-And-Evaluation.ipynb) | [Generation settings and evaluation](notes/08-evaluation.md) |
+| [9-Preference-Alignment.ipynb](9-Preference-Alignment.ipynb) | [Preference alignment](notes/09-preference.md) |
+| [10-Agent-Loop.ipynb](10-Agent-Loop.ipynb) | [Agent loop](notes/10-agent-loop.md) |
 
 ## Questions
 

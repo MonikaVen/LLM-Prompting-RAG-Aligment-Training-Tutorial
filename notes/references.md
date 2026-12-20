@@ -24,6 +24,9 @@
 15. Hart, Nilsson, and Raphael, A* (1968). https://doi.org/10.1109/TSSC.1968.300136
 16. Kocsis and Szepesvári, MCTS (2006). https://doi.org/10.1007/11871842_29
 17. Nau et al., SHOP2 HTN planning (2003). https://doi.org/10.1613/jair.1141
+18. Yao et al., ReAct (2022). https://arxiv.org/abs/2210.03629
+19. Greshake et al., indirect prompt injection (2023). https://arxiv.org/abs/2302.12173
+20. Rafailov et al., Direct Preference Optimization (2023). https://arxiv.org/abs/2305.18290
 
 ## Further papers
 
@@ -32,7 +35,6 @@
 - Tay et al., Efficient Transformers: A Survey (2020). https://arxiv.org/abs/2009.06732
 - Kaplan et al., Scaling Laws for Neural Language Models (2020). https://arxiv.org/abs/2001.08361
 - Touvron et al., LLaMA (2023). https://arxiv.org/abs/2302.13971
-- Rafailov et al., Direct Preference Optimization (2023). https://arxiv.org/abs/2305.18290
 - Ziegler et al., Learning to Summarize with Human Feedback (2020). https://arxiv.org/abs/2009.01325
 
 ## Open weights and datasets

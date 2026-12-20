@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Agent loop</title>
+  <desc id="desc">The agent proposes a tool call, checks the schema, stores the observation, and stops on an answer or a step budget.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="36" fill="#0f172a" font-size="18" font-weight="700">Call, check, remember, stop</text>
+    <g>
+      <rect x="28" y="68" width="156" height="112" rx="12" fill="#4c1d95"/>
+      <text x="106" y="112" fill="#fff" font-size="15" font-weight="700">Propose</text>
+      <text x="106" y="136" fill="#ddd6fe" font-size="12">Tool and arguments</text>
+    </g>
+    <g>
+      <rect x="200" y="68" width="156" height="112" rx="12" fill="#2563eb"/>
+      <text x="278" y="112" fill="#fff" font-size="15" font-weight="700">Schema</text>
+      <text x="278" y="136" fill="#dbeafe" font-size="12">Accept or reject</text>
+    </g>
+    <g>
+      <rect x="372" y="68" width="156" height="112" rx="12" fill="#0f766e"/>
+      <text x="450" y="112" fill="#fff" font-size="15" font-weight="700">Observe</text>
+      <text x="450" y="136" fill="#ccfbf1" font-size="12">Tool text is data</text>
+    </g>
+    <g>
+      <rect x="544" y="68" width="156" height="112" rx="12" fill="#b45309"/>
+      <text x="622" y="112" fill="#fff" font-size="15" font-weight="700">Memory</text>
+      <text x="622" y="136" fill="#ffedd5" font-size="12">Reuse the fact</text>
+    </g>
+    <g>
+      <rect x="716" y="68" width="156" height="112" rx="12" fill="#0f172a"/>
+      <text x="794" y="112" fill="#fff" font-size="15" font-weight="700">Stop</text>
+      <text x="794" y="136" fill="#cbd5e1" font-size="12">Answer or budget</text>
+    </g>
+  </g>
+</svg>

@@ -25,4 +25,4 @@ Papers:
 - HTN: https://doi.org/10.1613/jair.1141
 - Replanning: https://strathprints.strath.ac.uk/2776
 
-Back to the [introduction](../Introduction.md)
+Next: [Generation settings and evaluation](08-evaluation.md)

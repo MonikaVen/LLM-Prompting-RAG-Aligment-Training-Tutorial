@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Preference alignment</title>
+  <desc id="desc">A chosen answer and a rejected answer are scored. DPO raises the chosen margin against a frozen reference model.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="36" fill="#0f172a" font-size="18" font-weight="700">Prefer one answer over another</text>
+    <g>
+      <rect x="36" y="68" width="180" height="112" rx="12" fill="#4c1d95"/>
+      <text x="126" y="112" fill="#fff" font-size="15" font-weight="700">Prompt</text>
+      <text x="126" y="136" fill="#ddd6fe" font-size="12">Same question</text>
+    </g>
+    <g>
+      <rect x="246" y="68" width="180" height="112" rx="12" fill="#0f766e"/>
+      <text x="336" y="112" fill="#fff" font-size="15" font-weight="700">Chosen</text>
+      <text x="336" y="136" fill="#ccfbf1" font-size="12">Paris</text>
+    </g>
+    <g>
+      <rect x="456" y="68" width="180" height="112" rx="12" fill="#b45309"/>
+      <text x="546" y="112" fill="#fff" font-size="15" font-weight="700">Rejected</text>
+      <text x="546" y="136" fill="#ffedd5" font-size="12">Lyon</text>
+    </g>
+    <g>
+      <rect x="666" y="68" width="198" height="112" rx="12" fill="#0f172a"/>
+      <text x="765" y="112" fill="#fff" font-size="15" font-weight="700">DPO update</text>
+      <text x="765" y="136" fill="#cbd5e1" font-size="12">Raise the margin</text>
+    </g>
+  </g>
+</svg>
