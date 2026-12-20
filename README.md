@@ -2,7 +2,7 @@
 
 ![Prompting and finetuning an open-source LLM](assets/title-slide.jpg)
 
-A hands-on tutorial for prompting an LLM, adding retrieval, comparing context indexes, aligning a model with QLoRA, inspecting a fully open training stack, fine-tuning OLMo with supervised learning, RLHF, and DPO, building a small agent, and running reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation, retry, a transformer written to read equations, a router with math, physics, and language heads, efficient goal seeking, a contemporary open-weight clone, and a JEPA world model.
+A hands-on tutorial for prompting an LLM, adding retrieval, comparing context indexes, aligning a model with QLoRA, inspecting a fully open training stack, fine-tuning OLMo with supervised learning, RLHF, and DPO, building a small agent, and running reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation, retry, a transformer written to read equations, a router with math, physics, and language heads, efficient goal seeking, a contemporary open-weight clone, a JEPA world model, and a router with math, language, and business heads.
 
 The repository name keeps the original spelling `Aligment`. The notebooks below are the current files.
 
@@ -10,7 +10,7 @@ The repository name keeps the original spelling `Aligment`. The notebooks below 
 
 ![Tutorial learning path](assets/learning-path.svg)
 
-Work through the notebooks in order. Notebooks 01, 04, 07, and 09-20 run on CPU. Notebooks 02, 03, 05, and 06 need a GPU. Notebook 08 needs an OpenAI API key.
+Work through the notebooks in order. Notebooks 01, 04, 07, and 09-21 run on CPU. Notebooks 02, 03, 05, and 06 need a GPU. Notebook 08 needs an OpenAI API key.
 
 | Step | Notebook | What you do | Needs |
 | --- | --- | --- | --- |
@@ -34,6 +34,7 @@ Work through the notebooks in order. Notebooks 01, 04, 07, and 09-20 run on CPU.
 | 18 | [18-Efficient-Goal-Seeking.ipynb](18-Efficient-Goal-Seeking.ipynb) | Compare goal searches, split subgoals, replan after a failed drive, learn a line policy, and check progress | CPU |
 | 19 | [19-Contemporary-LLM-Clone.ipynb](19-Contemporary-LLM-Clone.ipynb) | Load DeepSeek and GLM checkpoints and stream public clone datasets | CPU |
 | 20 | [20-JEPA-World-Model.ipynb](20-JEPA-World-Model.ipynb) | Train a JEPA on grid frames, predict the next latent, and plan toward a goal frame | CPU |
+| 21 | [21-Math-Language-Business-Heads.ipynb](21-Math-Language-Business-Heads.ipynb) | Route math, language, and SEC business strings to separate heads and inspect business attention | CPU |
 
 Open a notebook in Colab from the badge at the top of that notebook. Those badges open the files on `main`. Use a GPU runtime for notebooks 02, 03, 05, and 06.
 
@@ -97,6 +98,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | 18 | No model and no API key. The goal searches run on CPU. |
 | 19 | Downloads `deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B` and `zai-org/glm-edge-1.5b-chat`. The two checkpoints load one at a time on CPU. |
 | 20 | No pretrained model and no API key. The JEPA and the latent world model train on CPU. |
+| 21 | Streams math and arXiv rows, and downloads SEC company facts. The router and the three heads train on CPU. |
 | Colab | The first code cell installs the latest packages into the running kernel with uv. An existing torch build is kept. |
 
 ## Slides and background
@@ -130,9 +132,10 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | `GEM/viggo` parquet files | Notebook 05 |
 | `wikimedia/wikipedia`, `20231101.en` | Notebook 06 |
 | `rajpurkar/squad` | Notebook 07 |
-| `donoway/deepmind-math-arithmetic` | Notebooks 16 and 17 |
 | `camel-ai/physics` | Notebook 17 |
-| `common-pile/arxiv_abstracts` | Notebook 17 |
+| `common-pile/arxiv_abstracts` | Notebooks 17 and 21 |
+| `donoway/deepmind-math-arithmetic` | Notebooks 16, 17, and 21 |
+| SEC company facts | Notebook 21 |
 | `HuggingFaceFW/fineweb-edu`, `open-web-math/open-web-math`, `code-search-net/code_search_net` | Notebook 19 |
 | `databricks/databricks-dolly-15k`, `HuggingFaceH4/ultrachat_200k`, `HuggingFaceH4/ultrafeedback_binarized` | Notebook 19 |
 | `openai/gsm8k`, `HuggingFaceH4/MATH-500`, `cais/mmlu` | Notebook 19 |

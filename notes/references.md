@@ -71,6 +71,7 @@
 - Notebook 17 trains on `donoway/deepmind-math-arithmetic`, `camel-ai/physics`, and `common-pile/arxiv_abstracts`.
 - Notebook 19 streams FineWeb-Edu, Wikipedia, OpenWebMath, CodeSearchNet, Dolly, UltraChat, UltraFeedback, GSM8K, MATH-500, and MMLU. These are public stand-ins. They are not the unpublished DeepSeek, GLM, or Qwen pretraining mixes.
 - Notebook 20 trains on generated 8 by 8 grid frames and does not download a dataset.
+- Notebook 21 trains on `donoway/deepmind-math-arithmetic`, `common-pile/arxiv_abstracts`, and SEC company facts.
 
 Dataset links:
 
@@ -80,6 +81,7 @@ Dataset links:
 - DeepMind arithmetic: https://huggingface.co/datasets/donoway/deepmind-math-arithmetic
 - CAMEL physics: https://huggingface.co/datasets/camel-ai/physics
 - arXiv abstracts: https://huggingface.co/datasets/common-pile/arxiv_abstracts
+- SEC company facts: https://www.sec.gov/search-filings/edgar-application-programming-interfaces
 - FineWeb-Edu: https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu
 - OpenWebMath: https://huggingface.co/datasets/open-web-math/open-web-math
 - CodeSearchNet: https://huggingface.co/datasets/code-search-net/code_search_net

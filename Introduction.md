@@ -26,6 +26,7 @@ Read one short page for the notebook you are running. Setup, the notebook order,
 | [18-Efficient-Goal-Seeking.ipynb](18-Efficient-Goal-Seeking.ipynb) | [Efficient goal seeking](notes/18-goal-seeking.md) |
 | [19-Contemporary-LLM-Clone.ipynb](19-Contemporary-LLM-Clone.ipynb) | [Contemporary LLM clone](notes/19-contemporary-clone.md) |
 | [20-JEPA-World-Model.ipynb](20-JEPA-World-Model.ipynb) | [JEPA world model](notes/20-jepa-world-model.md) |
+| [21-Math-Language-Business-Heads.ipynb](21-Math-Language-Business-Heads.ipynb) | [Math, language, and business heads](notes/21-business-heads.md) |
 
 ## Questions
 
