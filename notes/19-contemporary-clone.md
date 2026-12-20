@@ -47,4 +47,4 @@ Papers:
 - DeepSeek-V3: https://arxiv.org/abs/2412.19437
 - GLM-4: https://arxiv.org/abs/2406.12793
 
-Next: back to the [introduction](../Introduction.md)
+Next: [JEPA world model](20-jepa-world-model.md)

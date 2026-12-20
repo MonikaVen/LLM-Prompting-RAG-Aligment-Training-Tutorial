@@ -25,6 +25,7 @@ Read one short page for the notebook you are running. Setup, the notebook order,
 | [17-Math-Physics-Language-Heads.ipynb](17-Math-Physics-Language-Heads.ipynb) | [Math, physics, and language heads](notes/17-routed-heads.md) |
 | [18-Efficient-Goal-Seeking.ipynb](18-Efficient-Goal-Seeking.ipynb) | [Efficient goal seeking](notes/18-goal-seeking.md) |
 | [19-Contemporary-LLM-Clone.ipynb](19-Contemporary-LLM-Clone.ipynb) | [Contemporary LLM clone](notes/19-contemporary-clone.md) |
+| [20-JEPA-World-Model.ipynb](20-JEPA-World-Model.ipynb) | [JEPA world model](notes/20-jepa-world-model.md) |
 
 ## Questions
 
