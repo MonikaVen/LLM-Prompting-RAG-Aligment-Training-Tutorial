@@ -45,6 +45,7 @@
 36. Assran et al., I-JEPA (2023). https://arxiv.org/abs/2301.08243
 37. Bardes et al., V-JEPA (2024). https://arxiv.org/abs/2404.08471
 38. Assran et al., V-JEPA 2 (2025). https://arxiv.org/abs/2506.09985
+39. Toscano, Jiang, and Karniadakis, Operator Language Model (2026). https://arxiv.org/abs/2612.22806
 
 ## Further papers
 
@@ -72,6 +73,7 @@
 - Notebook 19 streams FineWeb-Edu, Wikipedia, OpenWebMath, CodeSearchNet, Dolly, UltraChat, UltraFeedback, GSM8K, MATH-500, and MMLU. These are public stand-ins. They are not the unpublished DeepSeek, GLM, or Qwen pretraining mixes.
 - Notebook 20 trains on generated 8 by 8 grid frames and does not download a dataset.
 - Notebook 21 trains on `donoway/deepmind-math-arithmetic`, `common-pile/arxiv_abstracts`, and SEC company facts.
+- Notebook 22 trains on simulated heat, advection, and advection-diffusion fields and does not download a dataset.
 
 Dataset links:
 

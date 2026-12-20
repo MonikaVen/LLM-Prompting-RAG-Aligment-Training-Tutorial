@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Operator language model</title>
+  <desc id="desc">Encode example solutions, text, or sparse measurements into an operator latent, predict the next field, then correct it with the identified equation.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="34" fill="#0f172a" font-size="18" font-weight="700">Read the equation, predict, then correct</text>
+    <g>
+      <rect x="24" y="62" width="190" height="92" rx="12" fill="#4c1d95"/>
+      <text x="119" y="100" fill="#fff" font-size="14" font-weight="700">Description</text>
+      <text x="119" y="122" fill="#ddd6fe" font-size="12">Examples, text, or points</text>
+    </g>
+    <g>
+      <rect x="238" y="62" width="190" height="92" rx="12" fill="#1d4ed8"/>
+      <text x="333" y="100" fill="#fff" font-size="14" font-weight="700">Operator latent</text>
+      <text x="333" y="122" fill="#dbeafe" font-size="12">JEPA, no family labels</text>
+    </g>
+    <g>
+      <rect x="452" y="62" width="190" height="92" rx="12" fill="#0f766e"/>
+      <text x="547" y="100" fill="#fff" font-size="14" font-weight="700">Prediction</text>
+      <text x="547" y="122" fill="#ccfbf1" font-size="12">Next field on the grid</text>
+    </g>
+    <g>
+      <rect x="666" y="62" width="210" height="92" rx="12" fill="#9f1239"/>
+      <text x="771" y="100" fill="#fff" font-size="14" font-weight="700">Corrector</text>
+      <text x="771" y="122" fill="#fecdd3" font-size="12">Solver for the identified PDE</text>
+    </g>
+    <text x="450" y="190" fill="#64748b" font-size="12">Notebook 22 trains a small operator model on heat, advection, and advection-diffusion.</text>
+  </g>
+</svg>
