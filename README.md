@@ -28,12 +28,19 @@ Open a notebook in Colab from the badge at the top of that notebook. Use a GPU r
 
 ## Setup
 
-Python 3.10 or newer is recommended.
+Python 3.11 or newer is required. This project uses [uv](https://docs.astral.sh/uv/).
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv sync
+uv run jupyter lab
+```
+
+`uv.lock` records the resolved package set. To refresh every dependency to the latest release:
+
+```bash
+uv lock --upgrade
+uv sync
 ```
 
 Copy `.env.example` to `.env` if you want local environment variables.
@@ -42,6 +49,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 - Notebook 5 needs `OPENAI_API_KEY`.
 - Notebook 3 can take a long time. The default run is a short demo; raise `max_steps` for a fuller fine-tune.
 - Notebook 4 can load OLMo 2 1B on a single GPU. Full OLMo pretraining needs a multi-GPU machine.
+- In Colab, the first code cell installs the latest packages with uv.
 
 ## Slides and background
 
