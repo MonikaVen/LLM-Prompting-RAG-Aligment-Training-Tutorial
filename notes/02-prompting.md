@@ -1,6 +1,6 @@
 # Prompting and chain-of-thought
 
-Notebook: [1-Mistral-7B-Effective-Prompt.ipynb](../1-Mistral-7B-Effective-Prompt.ipynb)
+Notebook: [02-Mistral-7B-Effective-Prompt.ipynb](../02-Mistral-7B-Effective-Prompt.ipynb)
 
 ![Three prompting styles](../assets/prompting-compare.svg)
 
@@ -21,4 +21,4 @@ Papers:
 - Mistral 7B: https://arxiv.org/abs/2310.06825
 - Chain-of-thought prompting: https://arxiv.org/abs/2201.11903
 
-Next: [Retrieval-augmented generation](02-rag.md)
+Next: [Retrieval-augmented generation](03-rag.md)

@@ -1,6 +1,6 @@
 # Planning algorithms
 
-Notebook: [7-Planning-Algorithms.ipynb](../7-Planning-Algorithms.ipynb)
+Notebook: [09-Planning-Algorithms.ipynb](../09-Planning-Algorithms.ipynb)
 
 ![Planning and search](../assets/planning-flow.svg)
 
@@ -25,4 +25,4 @@ Papers:
 - HTN: https://doi.org/10.1613/jair.1141
 - Replanning: https://strathprints.strath.ac.uk/2776
 
-Next: [Generation settings and evaluation](08-evaluation.md)
+Next: [Generation settings and evaluation](10-evaluation.md)

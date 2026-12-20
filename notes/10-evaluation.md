@@ -1,6 +1,6 @@
 # Generation settings and evaluation
 
-Notebook: [8-Generation-And-Evaluation.ipynb](../8-Generation-And-Evaluation.ipynb)
+Notebook: [10-Generation-And-Evaluation.ipynb](../10-Generation-And-Evaluation.ipynb)
 
 ![Generation and evaluation](../assets/generation-eval.svg)
 
@@ -22,4 +22,4 @@ The small model followed the instruction in the passage and answered `BANANA`. T
 
 A prompt reminder is not the check. The passage is untrusted data, and the answer still has to contain the passage fact.
 
-Next: [Preference alignment](09-preference.md)
+Next: [Preference alignment](11-preference.md)

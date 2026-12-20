@@ -1,6 +1,6 @@
 # Tokenization and next-token windows
 
-Notebook: [0-Tokenizer-Use.ipynb](../0-Tokenizer-Use.ipynb)
+Notebook: [01-Tokenizer-Use.ipynb](../01-Tokenizer-Use.ipynb)
 
 ![Sliding window next-token examples](../assets/tokenization-window.svg)
 
@@ -24,6 +24,6 @@ Training pairs are a window of token IDs and the same window shifted by one toke
 
 An embedding table turns each token ID into a vector. A positional embedding adds where the token sits in the sequence. The notebook prints the resulting tensor shapes.
 
-The later notebook [Write a transformer that reads equations](13-equation-transformer.md) builds the decoder that uses those embeddings.
+The later notebook [Write a transformer that reads equations](15-equation-transformer.md) builds the decoder that uses those embeddings.
 
-Next: [Prompting and chain-of-thought](01-prompting.md)
+Next: [Prompting and chain-of-thought](02-prompting.md)

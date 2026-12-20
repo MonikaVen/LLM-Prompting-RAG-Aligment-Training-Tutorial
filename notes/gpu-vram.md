@@ -28,11 +28,11 @@ Parameter counts come from the published safetensors files.
 | Mistral 7B v0.3 and Mistral 7B Instruct v0.3 | 7,248,023,552 | 14.50 GB | 3.62 GB |
 | OLMo 2 1B (`allenai/OLMo-2-0425-1B`) | 1,484,916,736 | 2.97 GB | not used here |
 
-Notebook 0 stays on CPU and does not load these weights.
+Notebook 01 stays on CPU and does not load these weights.
 
-Notebooks 1, 2, and 3 load Mistral in 4-bit. The 3.62 GB figure is only the packed weights. Plan on more than 4-bit weight memory: a 16 GB GPU is the practical target for those notebooks. A 8 GB GPU is often too tight once the runtime and generation cache are included.
+Notebooks 02, 03, and 04 load Mistral in 4-bit. The 3.62 GB figure is only the packed weights. Plan on more than 4-bit weight memory: a 16 GB GPU is the practical target for those notebooks. A 8 GB GPU is often too tight once the runtime and generation cache are included.
 
-Notebook 4 loads OLMo 2 1B in float16 on GPU, about 2.97 GB of weights, or in float32 on CPU, about 5.94 GB of system RAM.
+Notebook 05 loads OLMo 2 1B in float16 on GPU, about 2.97 GB of weights, or in float32 on CPU, about 5.94 GB of system RAM. Notebook 06 fine-tunes that model with a LoRA adapter and keeps one OLMo copy in memory at a time.
 
 ## What to add after the weights
 
@@ -78,7 +78,7 @@ QLoRA memory ≈ 4-bit base weights
              + activations
 ```
 
-The base model stays frozen and quantized. Only the small adapter tensors are trained. Gradient checkpointing lowers activation memory and spends extra compute. This is why notebook 3 can align Mistral 7B on one GPU, while a full 7B finetune usually cannot.
+The base model stays frozen and quantized. Only the small adapter tensors are trained. Gradient checkpointing lowers activation memory and spends extra compute. This is why notebook 04 can align Mistral 7B on one GPU, while a full 7B finetune usually cannot.
 
 ## A practical check
 
