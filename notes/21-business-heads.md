@@ -20,7 +20,7 @@ The shuffled set held out every eighth string. The CPU run used `562` training s
 
 The shared layers are a small causal transformer. The router averages the unpadded hidden states and chooses math, language, or business. Each head is a linear next-character classifier. The model had `119235` parameters.
 
-On the CPU run, the loss was `14.0662` at step 0, `5.6274` at step 80, `4.411` at step 160, and `4.3945` at step 239.
+On the CPU run, the loss was `14.0662` at step 0, `5.6245` at step 80, `4.4382` at step 160, and `4.4063` at step 239.
 
 The held-out router chose the matching head on `81 / 81` strings. The chosen heads predicted `1740 / 3266` next characters.
 
@@ -32,10 +32,10 @@ The last position of that business string placed this attention mass on the metr
 
 | Head | Metric words | Digits |
 | --- | --- | --- |
-| 0 | 0.3651 | 0.1549 |
-| 1 | 0.6349 | 0.0012 |
-| 2 | 0.3336 | 0.4046 |
-| 3 | 0.4545 | 0.0492 |
+| 0 | 0.3871 | 0.1318 |
+| 1 | 0.6857 | 0.0008 |
+| 2 | 0.4179 | 0.4169 |
+| 3 | 0.3233 | 0.092 |
 
 Head 1 placed the largest mass on the metric words. Head 2 placed the largest mass on the digits.
 
