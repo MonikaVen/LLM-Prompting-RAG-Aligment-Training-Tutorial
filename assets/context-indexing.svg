@@ -29,6 +29,6 @@
       <text x="798" y="100" fill="#fff" font-size="14" font-weight="700">Return</text>
       <text x="798" y="122" fill="#fecdd3" font-size="12">Child hit, parent text</text>
     </g>
-    <text x="450" y="190" fill="#64748b" font-size="12">Notebook 04 prints which passage each index ranks first for the same question.</text>
+    <text x="450" y="190" fill="#64748b" font-size="12">Notebook 04 also ranks summaries, token matches, and a rewritten question.</text>
   </g>
 </svg>

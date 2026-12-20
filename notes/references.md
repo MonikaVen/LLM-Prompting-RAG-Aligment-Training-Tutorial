@@ -33,6 +33,9 @@
 24. Patil et al., Gorilla (2023). https://arxiv.org/abs/2305.15334
 25. Ouyang et al., InstructGPT and RLHF (2022). https://arxiv.org/abs/2203.02155
 26. Rajpurkar et al., SQuAD (2016). https://arxiv.org/abs/1606.05250
+27. Khattab and Zaharia, ColBERT (2020). https://arxiv.org/abs/2004.12832
+28. Formal et al., SPLADE (2021). https://arxiv.org/abs/2107.05720
+29. Sarthi et al., RAPTOR (2024). https://arxiv.org/abs/2401.18059
 
 ## Further papers
 

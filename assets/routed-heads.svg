@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Math, physics, and language heads</title>
+  <desc id="desc">A router reads the input, then the math head, physics head, or language head writes the next character. Attention heads mark physical quantities and operators.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="34" fill="#0f172a" font-size="18" font-weight="700">Math, physics, and language heads</text>
+    <g>
+      <rect x="24" y="62" width="150" height="92" rx="12" fill="#4c1d95"/>
+      <text x="99" y="100" fill="#fff" font-size="14" font-weight="700">Input</text>
+      <text x="99" y="122" fill="#ddd6fe" font-size="12">Math, physics, text</text>
+    </g>
+    <g>
+      <rect x="198" y="62" width="150" height="92" rx="12" fill="#1d4ed8"/>
+      <text x="273" y="100" fill="#fff" font-size="14" font-weight="700">Router</text>
+      <text x="273" y="122" fill="#dbeafe" font-size="12">Choose one head</text>
+    </g>
+    <g>
+      <rect x="372" y="62" width="150" height="92" rx="12" fill="#0f766e"/>
+      <text x="447" y="100" fill="#fff" font-size="14" font-weight="700">Math head</text>
+      <text x="447" y="122" fill="#ccfbf1" font-size="12">Arithmetic strings</text>
+    </g>
+    <g>
+      <rect x="546" y="62" width="150" height="92" rx="12" fill="#b45309"/>
+      <text x="621" y="100" fill="#fff" font-size="14" font-weight="700">Physics head</text>
+      <text x="621" y="122" fill="#ffedd5" font-size="12">Quantities, operators</text>
+    </g>
+    <g>
+      <rect x="720" y="62" width="156" height="92" rx="12" fill="#9f1239"/>
+      <text x="798" y="100" fill="#fff" font-size="14" font-weight="700">Language head</text>
+      <text x="798" y="122" fill="#fecdd3" font-size="12">arXiv abstracts</text>
+    </g>
+    <text x="450" y="190" fill="#64748b" font-size="12">Notebook 17 trains the router and the three heads on the math, physics, and arXiv datasets.</text>
+  </g>
+</svg>

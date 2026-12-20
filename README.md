@@ -2,7 +2,7 @@
 
 ![Prompting and finetuning an open-source LLM](assets/title-slide.jpg)
 
-A hands-on tutorial for prompting an LLM, adding retrieval, comparing context indexes, aligning a model with QLoRA, inspecting a fully open training stack, fine-tuning OLMo with supervised learning, RLHF, and DPO, building a small agent, and running reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation, retry, and a transformer written to read equations.
+A hands-on tutorial for prompting an LLM, adding retrieval, comparing context indexes, aligning a model with QLoRA, inspecting a fully open training stack, fine-tuning OLMo with supervised learning, RLHF, and DPO, building a small agent, and running reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation, retry, a transformer written to read equations, and a router with math, physics, and language heads.
 
 The repository name keeps the original spelling `Aligment`. The notebooks below are the current files.
 
@@ -10,14 +10,14 @@ The repository name keeps the original spelling `Aligment`. The notebooks below 
 
 ![Tutorial learning path](assets/learning-path.svg)
 
-Work through the notebooks in order. Notebooks 01, 04, 07, and 09-16 run on CPU. Notebooks 02, 03, 05, and 06 need a GPU. Notebook 08 needs an OpenAI API key.
+Work through the notebooks in order. Notebooks 01, 04, 07, and 09-17 run on CPU. Notebooks 02, 03, 05, and 06 need a GPU. Notebook 08 needs an OpenAI API key.
 
 | Step | Notebook | What you do | Needs |
 | --- | --- | --- | --- |
 | 01 | [01-Tokenizer-Use.ipynb](01-Tokenizer-Use.ipynb) | Turn text into token IDs, sliding windows, and embeddings | CPU |
 | 02 | [02-Mistral-7B-Effective-Prompt.ipynb](02-Mistral-7B-Effective-Prompt.ipynb) | Compare a plain prompt, instruction tags, and chain-of-thought | GPU |
 | 03 | [03-Mistral-7B-RAG-Html.ipynb](03-Mistral-7B-RAG-Html.ipynb) | Retrieve passages, score the retrieval, check citations, and watch the context window | GPU |
-| 04 | [04-Context-Indexing.ipynb](04-Context-Indexing.ipynb) | Compare chunking, keyword search, embeddings, hybrid ranking, filters, and parent-child indexes | CPU |
+| 04 | [04-Context-Indexing.ipynb](04-Context-Indexing.ipynb) | Compare chunking, keyword search, embeddings, hybrid ranking, filters, summaries, and late interaction | CPU |
 | 05 | [05-Mistral-7B-Align-QLoRA.ipynb](05-Mistral-7B-Align-QLoRA.ipynb) | Align Mistral 7B to the ViGGO task with QLoRA | GPU, longer run |
 | 06 | [06-OLMO-LLM-Training.ipynb](06-OLMO-LLM-Training.ipynb) | Load OLMo 2 1B, build a Wikipedia data loader, and score held-out perplexity | GPU for generation |
 | 07 | [07-OLMo-Finetune-RLHF-DPO.ipynb](07-OLMo-Finetune-RLHF-DPO.ipynb) | Fine-tune OLMo on SQuAD with supervised learning, RLHF, and DPO | CPU |
@@ -30,6 +30,7 @@ Work through the notebooks in order. Notebooks 01, 04, 07, and 09-16 run on CPU.
 | 14 | [14-Structured-Tool-Calls.ipynb](14-Structured-Tool-Calls.ipynb) | Parse model JSON, run a written tool call, and reject a missing source | CPU |
 | 15 | [15-Confirmation-And-Retry.ipynb](15-Confirmation-And-Retry.ipynb) | Hold a send until it is confirmed, then retry one tool error | CPU |
 | 16 | [16-Equation-Transformer.ipynb](16-Equation-Transformer.ipynb) | Write a transformer, train it on equations, and score a checker-based reward update | CPU |
+| 17 | [17-Math-Physics-Language-Heads.ipynb](17-Math-Physics-Language-Heads.ipynb) | Route math, physics, and arXiv inputs to separate heads and inspect quantity and operator attention | CPU |
 
 Open a notebook in Colab from the badge at the top of that notebook. Use a GPU runtime for notebooks 02, 03, 05, and 06.
 
@@ -89,6 +90,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | 14 | Downloads `Qwen/Qwen2.5-0.5B-Instruct`. The schema check runs after the model writes JSON. |
 | 15 | No model and no API key. |
 | 16 | No pretrained model and no API key. The notebook trains a small transformer on CPU. |
+| 17 | Streams math, physics, and arXiv rows. The router and the three heads train on CPU. |
 | Colab | The first code cell installs the latest packages into the running kernel with uv. An existing torch build is kept. |
 
 ## Slides and background
