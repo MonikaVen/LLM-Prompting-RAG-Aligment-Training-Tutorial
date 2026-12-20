@@ -46,6 +46,11 @@
 37. Bardes et al., V-JEPA (2024). https://arxiv.org/abs/2404.08471
 38. Assran et al., V-JEPA 2 (2025). https://arxiv.org/abs/2506.09985
 39. Toscano, Jiang, and Karniadakis, Operator Language Model (2026). https://arxiv.org/abs/2612.22806
+40. Hoffmann et al., Training Compute-Optimal Large Language Models (Chinchilla) (2022). https://arxiv.org/abs/2203.15556
+41. Muennighoff et al., Scaling Data-Constrained Language Models (2023). https://arxiv.org/abs/2305.16264
+42. Penedo et al., FineWeb2 (2025). https://arxiv.org/abs/2506.20920
+43. Burchell et al., HPLT 2.0 (2025). https://arxiv.org/abs/2503.10267
+44. Jumelet, Weissweiler, and Bisazza, MultiBLiMP 1.0 (2025). https://arxiv.org/abs/2504.02768
 
 ## Further papers
 
@@ -74,6 +79,7 @@
 - Notebook 20 trains on generated 8 by 8 grid frames and does not download a dataset.
 - Notebook 21 trains on `donoway/deepmind-math-arithmetic`, `common-pile/arxiv_abstracts`, and SEC company facts.
 - Notebook 22 trains on simulated heat, advection, and advection-diffusion fields and does not download a dataset.
+- Notebook 23 streams the Lithuanian parts of Wikipedia, Wikisource, Europarl, FinePDFs, FineWeb-2, HPLT 2.0, GlotCC, mC4, and CulturaY, and evaluates on MultiBLiMP. CulturaX and the Neurotechnology Lithuanian benchmarks are gated and not loaded.
 
 Dataset links:
 

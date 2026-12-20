@@ -28,6 +28,7 @@ Read one short page for the notebook you are running. Setup, the notebook order,
 | [20-JEPA-World-Model.ipynb](20-JEPA-World-Model.ipynb) | [JEPA world model](notes/20-jepa-world-model.md) |
 | [21-Math-Language-Business-Heads.ipynb](21-Math-Language-Business-Heads.ipynb) | [Math, language, and business heads](notes/21-business-heads.md) |
 | [22-Operator-Language-Model.ipynb](22-Operator-Language-Model.ipynb) | [Operator language model](notes/22-operator-language-model.md) |
+| [23-Lithuanian-LLM-Pretraining.ipynb](23-Lithuanian-LLM-Pretraining.ipynb) | [Lithuanian LLM pretraining](notes/23-lithuanian-pretraining.md) |
 
 ## Questions
 

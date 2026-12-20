@@ -42,4 +42,4 @@ A learned map from the sparse points into the operator latent did not separate t
 
 Paper: https://arxiv.org/abs/2612.22806
 
-Next: back to the [introduction](../Introduction.md)
+Next: [Lithuanian LLM pretraining](23-lithuanian-pretraining.md)
