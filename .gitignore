@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+wandb/
+logs/
+mistral-viggo-finetune/
+outputs/
+models/
+data/*.pdf
+.cache/

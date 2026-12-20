@@ -1,0 +1,34 @@
+[project]
+name = "llm-prompting-rag-alignment-training-tutorial"
+version = "0.2.0"
+description = "Hands-on tutorial for LLM prompting, RAG, QLoRA alignment, OLMo, and a small agent."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate",
+    "beautifulsoup4",
+    "bitsandbytes",
+    "datasets",
+    "faiss-cpu",
+    "html2text",
+    "ipykernel",
+    "jinja2",
+    "jupyterlab",
+    "llama-index",
+    "llama-index-embeddings-openai",
+    "llama-index-llms-openai",
+    "llama-index-readers-file",
+    "nest-asyncio",
+    "peft",
+    "pypdf",
+    "python-dotenv",
+    "requests",
+    "sentence-transformers",
+    "sentencepiece",
+    "tiktoken",
+    "torch",
+    "transformers",
+]
+
+[tool.uv]
+package = false
