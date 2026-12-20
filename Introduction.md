@@ -24,6 +24,7 @@ Read one short page for the notebook you are running. Setup, the notebook order,
 | [16-Equation-Transformer.ipynb](16-Equation-Transformer.ipynb) | [Write a transformer that reads equations](notes/16-equation-transformer.md) |
 | [17-Math-Physics-Language-Heads.ipynb](17-Math-Physics-Language-Heads.ipynb) | [Math, physics, and language heads](notes/17-routed-heads.md) |
 | [18-Efficient-Goal-Seeking.ipynb](18-Efficient-Goal-Seeking.ipynb) | [Efficient goal seeking](notes/18-goal-seeking.md) |
+| [19-Contemporary-LLM-Clone.ipynb](19-Contemporary-LLM-Clone.ipynb) | [Contemporary LLM clone](notes/19-contemporary-clone.md) |
 
 ## Questions
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Contemporary LLM clone</title>
+  <desc id="desc">Load a published DeepSeek distill and a GLM chat checkpoint, then stream public datasets for pretraining, instruction, preference, and evaluation.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="34" fill="#0f172a" font-size="18" font-weight="700">Published weights, public stand-in data</text>
+    <g>
+      <rect x="24" y="62" width="190" height="92" rx="12" fill="#4c1d95"/>
+      <text x="119" y="100" fill="#fff" font-size="14" font-weight="700">DeepSeek distill</text>
+      <text x="119" y="122" fill="#ddd6fe" font-size="12">1.5B reasoning checkpoint</text>
+    </g>
+    <g>
+      <rect x="238" y="62" width="190" height="92" rx="12" fill="#1d4ed8"/>
+      <text x="333" y="100" fill="#fff" font-size="14" font-weight="700">GLM chat</text>
+      <text x="333" y="122" fill="#dbeafe" font-size="12">1.5B chat checkpoint</text>
+    </g>
+    <g>
+      <rect x="452" y="62" width="190" height="92" rx="12" fill="#0f766e"/>
+      <text x="547" y="100" fill="#fff" font-size="14" font-weight="700">Public data</text>
+      <text x="547" y="122" fill="#ccfbf1" font-size="12">Web, math, code, pairs</text>
+    </g>
+    <g>
+      <rect x="666" y="62" width="210" height="92" rx="12" fill="#9f1239"/>
+      <text x="771" y="100" fill="#fff" font-size="14" font-weight="700">Clone batch</text>
+      <text x="771" y="122" fill="#fecdd3" font-size="12">Window, answer, preference</text>
+    </g>
+    <text x="450" y="190" fill="#64748b" font-size="12">Notebook 19 loads two small checkpoints and formats public rows a clone can train on.</text>
+  </g>
+</svg>

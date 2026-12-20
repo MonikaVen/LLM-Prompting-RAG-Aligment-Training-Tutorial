@@ -2,7 +2,7 @@
 
 ![Prompting and finetuning an open-source LLM](assets/title-slide.jpg)
 
-A hands-on tutorial for prompting an LLM, adding retrieval, comparing context indexes, aligning a model with QLoRA, inspecting a fully open training stack, fine-tuning OLMo with supervised learning, RLHF, and DPO, building a small agent, and running reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation, retry, a transformer written to read equations, a router with math, physics, and language heads, and efficient goal seeking.
+A hands-on tutorial for prompting an LLM, adding retrieval, comparing context indexes, aligning a model with QLoRA, inspecting a fully open training stack, fine-tuning OLMo with supervised learning, RLHF, and DPO, building a small agent, and running reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation, retry, a transformer written to read equations, a router with math, physics, and language heads, efficient goal seeking, and a contemporary open-weight clone.
 
 The repository name keeps the original spelling `Aligment`. The notebooks below are the current files.
 
@@ -10,7 +10,7 @@ The repository name keeps the original spelling `Aligment`. The notebooks below 
 
 ![Tutorial learning path](assets/learning-path.svg)
 
-Work through the notebooks in order. Notebooks 01, 04, 07, and 09-18 run on CPU. Notebooks 02, 03, 05, and 06 need a GPU. Notebook 08 needs an OpenAI API key.
+Work through the notebooks in order. Notebooks 01, 04, 07, and 09-19 run on CPU. Notebooks 02, 03, 05, and 06 need a GPU. Notebook 08 needs an OpenAI API key.
 
 | Step | Notebook | What you do | Needs |
 | --- | --- | --- | --- |
@@ -32,6 +32,7 @@ Work through the notebooks in order. Notebooks 01, 04, 07, and 09-18 run on CPU.
 | 16 | [16-Equation-Transformer.ipynb](16-Equation-Transformer.ipynb) | Write a transformer, train it on equations, and score a checker-based reward update | CPU |
 | 17 | [17-Math-Physics-Language-Heads.ipynb](17-Math-Physics-Language-Heads.ipynb) | Route math, physics, and arXiv inputs to separate heads and inspect quantity and operator attention | CPU |
 | 18 | [18-Efficient-Goal-Seeking.ipynb](18-Efficient-Goal-Seeking.ipynb) | Compare goal searches, split subgoals, replan after a failed drive, learn a line policy, and check progress | CPU |
+| 19 | [19-Contemporary-LLM-Clone.ipynb](19-Contemporary-LLM-Clone.ipynb) | Load DeepSeek and GLM checkpoints and stream public clone datasets | CPU |
 
 Open a notebook in Colab from the badge at the top of that notebook. Those badges open the files on `main`. Use a GPU runtime for notebooks 02, 03, 05, and 06.
 
@@ -93,6 +94,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | 16 | No pretrained model and no API key. The notebook trains a small transformer on CPU. |
 | 17 | Streams math, physics, and arXiv rows. The router and the three heads train on CPU. |
 | 18 | No model and no API key. The goal searches run on CPU. |
+| 19 | Downloads `deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B` and `zai-org/glm-edge-1.5b-chat`. The two checkpoints load one at a time on CPU. |
 | Colab | The first code cell installs the latest packages into the running kernel with uv. An existing torch build is kept. |
 
 ## Slides and background
@@ -111,6 +113,8 @@ Copy `.env.example` to `.env` if you want local environment variables.
 - ColBERT: https://arxiv.org/abs/2004.12832
 - SPLADE: https://arxiv.org/abs/2107.05720
 - RAPTOR: https://arxiv.org/abs/2401.18059
+- DeepSeek-R1: https://arxiv.org/abs/2501.12948
+- GLM-4: https://arxiv.org/abs/2406.12793
 
 ## Data
 
@@ -125,5 +129,8 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | `donoway/deepmind-math-arithmetic` | Notebooks 16 and 17 |
 | `camel-ai/physics` | Notebook 17 |
 | `common-pile/arxiv_abstracts` | Notebook 17 |
+| `HuggingFaceFW/fineweb-edu`, `open-web-math/open-web-math`, `code-search-net/code_search_net` | Notebook 19 |
+| `databricks/databricks-dolly-15k`, `HuggingFaceH4/ultrachat_200k`, `HuggingFaceH4/ultrafeedback_binarized` | Notebook 19 |
+| `openai/gsm8k`, `HuggingFaceH4/MATH-500`, `cais/mmlu` | Notebook 19 |
 
 The full paper and dataset list is in [notes/references.md](notes/references.md).

@@ -39,6 +39,9 @@
 30. Saxton et al., Analysing Mathematical Reasoning Abilities of Neural Models (2019). https://arxiv.org/abs/1904.01557
 31. Watkins and Dayan, Q-learning (1992). https://doi.org/10.1007/BF00992698
 32. Pohl, Heuristic Search Viewed as Path Finding in a Graph (1970). https://doi.org/10.1016/0004-3702(70)90007-X
+33. DeepSeek-AI, DeepSeek-R1 (2025). https://arxiv.org/abs/2501.12948
+34. DeepSeek-AI, DeepSeek-V3 (2024). https://arxiv.org/abs/2412.19437
+35. GLM Team, ChatGLM / GLM-4 (2024). https://arxiv.org/abs/2406.12793
 
 ## Further papers
 
@@ -52,7 +55,7 @@
 ## Open weights and datasets
 
 - GPT-2, BERT, GPT-J, T5, BLOOM, OPT, and FLAN-T5 are earlier public checkpoints.
-- Mistral 7B, OLMo 2 1B, Qwen2.5 0.5B Instruct, and `sentence-transformers/all-mpnet-base-v2` are the models loaded in this tutorial.
+- Mistral 7B, OLMo 2 1B, Qwen2.5 0.5B Instruct, `sentence-transformers/all-mpnet-base-v2`, DeepSeek-R1-Distill-Qwen-1.5B, and GLM-Edge-1.5B-Chat are the models loaded in this tutorial.
 - Notebooks 16 and 17 train small transformers from scratch and do not load those checkpoints.
 - Llama and Qwen are widely used open-weight families. Check the model card for license and access terms.
 - Dolma, Common Crawl, and The Pile are common pretraining sources.
@@ -63,6 +66,7 @@
 - Notebook 07 fine-tunes OLMo on `rajpurkar/squad`.
 - Notebook 16 trains on generated equations and on `donoway/deepmind-math-arithmetic`.
 - Notebook 17 trains on `donoway/deepmind-math-arithmetic`, `camel-ai/physics`, and `common-pile/arxiv_abstracts`.
+- Notebook 19 streams FineWeb-Edu, Wikipedia, OpenWebMath, CodeSearchNet, Dolly, UltraChat, UltraFeedback, GSM8K, MATH-500, and MMLU. These are public stand-ins. They are not the unpublished DeepSeek, GLM, or Qwen pretraining mixes.
 
 Dataset links:
 
@@ -72,5 +76,14 @@ Dataset links:
 - DeepMind arithmetic: https://huggingface.co/datasets/donoway/deepmind-math-arithmetic
 - CAMEL physics: https://huggingface.co/datasets/camel-ai/physics
 - arXiv abstracts: https://huggingface.co/datasets/common-pile/arxiv_abstracts
+- FineWeb-Edu: https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu
+- OpenWebMath: https://huggingface.co/datasets/open-web-math/open-web-math
+- CodeSearchNet: https://huggingface.co/datasets/code-search-net/code_search_net
+- Dolly: https://huggingface.co/datasets/databricks/databricks-dolly-15k
+- UltraChat: https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k
+- UltraFeedback: https://huggingface.co/datasets/HuggingFaceH4/ultrafeedback_binarized
+- GSM8K: https://huggingface.co/datasets/openai/gsm8k
+- MATH-500: https://huggingface.co/datasets/HuggingFaceH4/MATH-500
+- MMLU: https://huggingface.co/datasets/cais/mmlu
 
 Back to the [introduction](../Introduction.md)
