@@ -1,6 +1,6 @@
 # Introduction
 
-Read one short page for the notebook you are running. The older long page mixed history, methods, datasets, and papers in one scroll.
+Read one short page for the notebook you are running. Setup, the notebook order, and the GPU or CPU note for each file are in [README.md](README.md).
 
 ## Notebook pages
 
@@ -22,6 +22,7 @@ Read one short page for the notebook you are running. The older long page mixed 
 | [14-Structured-Tool-Calls.ipynb](14-Structured-Tool-Calls.ipynb) | [Structured output and tool calls](notes/14-structured-tools.md) |
 | [15-Confirmation-And-Retry.ipynb](15-Confirmation-And-Retry.ipynb) | [Confirmation and retry](notes/15-confirmation-retry.md) |
 | [16-Equation-Transformer.ipynb](16-Equation-Transformer.ipynb) | [Write a transformer that reads equations](notes/16-equation-transformer.md) |
+| [17-Math-Physics-Language-Heads.ipynb](17-Math-Physics-Language-Heads.ipynb) | [Math, physics, and language heads](notes/17-routed-heads.md) |
 
 ## Questions
 
