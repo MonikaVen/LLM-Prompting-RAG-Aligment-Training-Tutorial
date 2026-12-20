@@ -27,8 +27,10 @@ Parameter counts come from the published safetensors files.
 | --- | --- | --- | --- |
 | Mistral 7B v0.3 and Mistral 7B Instruct v0.3 | 7,248,023,552 | 14.50 GB | 3.62 GB |
 | OLMo 2 1B (`allenai/OLMo-2-0425-1B`) | 1,484,916,736 | 2.97 GB | not used here |
+| DeepSeek-R1-Distill-Qwen-1.5B | 1,777,088,000 | 3.55 GB | not used here |
+| GLM-Edge-1.5B-Chat | 1,472,055,296 | 2.94 GB | not used here |
 
-Notebooks 01, 04, 10, 13, 15, 16, 17, and 18 stay on CPU and do not load Mistral or OLMo. Notebook 04 downloads `sentence-transformers/all-mpnet-base-v2`. Notebooks 16 and 17 train small transformers from scratch. Notebook 18 searches a grid and trains a Q table with the Python standard library.
+Notebooks 01, 04, 10, 13, 15, 16, 17, and 18 stay on CPU and do not load Mistral or OLMo. Notebook 04 downloads `sentence-transformers/all-mpnet-base-v2`. Notebooks 16 and 17 train small transformers from scratch. Notebook 18 searches a grid and trains a Q table with the Python standard library. Notebook 19 loads the DeepSeek distill and the GLM chat checkpoint in float32 on CPU, one model at a time. Those float32 weights are about 7.11 GB and 5.89 GB.
 
 Notebooks 02, 03, and 05 load Mistral in 4-bit. The 3.62 GB figure is only the packed weights. Plan on more than 4-bit weight memory: a 16 GB GPU is the practical target for those notebooks. A 8 GB GPU is often too tight once the runtime and generation cache are included.
 

@@ -50,4 +50,4 @@ The wrong step from `(0, 0)` to `(0, 1)` raised the remaining distance from `3` 
 
 A* paper: https://doi.org/10.1109/TSSC.1968.300136
 
-Next: back to the [introduction](../Introduction.md)
+Next: [Contemporary LLM clone](19-contemporary-clone.md)
