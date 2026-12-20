@@ -2,7 +2,7 @@
 
 ![Prompting and finetuning an open-source LLM](assets/title-slide.jpg)
 
-A hands-on tutorial for prompting an LLM, adding retrieval, aligning a model with QLoRA, inspecting a fully open training stack, and building a small agent.
+A hands-on tutorial for prompting an LLM, adding retrieval, aligning a model with QLoRA, inspecting a fully open training stack, building a small agent, and running reasoning and planning procedures.
 
 The repository name keeps the original spelling `Aligment`. The notebooks below are the current files.
 
@@ -10,7 +10,7 @@ The repository name keeps the original spelling `Aligment`. The notebooks below 
 
 ![Tutorial learning path](assets/learning-path.svg)
 
-Work through the notebooks in order. Notebook 0 runs on CPU. Notebooks 1-4 need a GPU. Notebook 5 needs an OpenAI API key.
+Work through the notebooks in order. Notebooks 0, 6, and 7 run on CPU. Notebooks 1-4 need a GPU. Notebook 5 needs an OpenAI API key.
 
 | Step | Notebook | What you do | Needs |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@ Work through the notebooks in order. Notebook 0 runs on CPU. Notebooks 1-4 need 
 | 3 | [3-Mistral-7B-Align-QLoRA.ipynb](3-Mistral-7B-Align-QLoRA.ipynb) | Align Mistral 7B to the ViGGO task with QLoRA | GPU, longer run |
 | 4 | [4-OLMO-LLM-Training.ipynb](4-OLMO-LLM-Training.ipynb) | Load OLMo 2 1B and inspect a real pretraining launch path | GPU for generation |
 | 5 | [5-Agentic-AI.ipynb](5-Agentic-AI.ipynb) | Route a question over one paper to summary or retrieval | `OPENAI_API_KEY` |
+| 6 | [6-Reasoning-Algorithms.ipynb](6-Reasoning-Algorithms.ipynb) | Compare belief update, voting, tree search, and verification | CPU |
+| 7 | [7-Planning-Algorithms.ipynb](7-Planning-Algorithms.ipynb) | Run A*, MCTS, HTN planning, and replanning | CPU |
 
 Open a notebook in Colab from the badge at the top of that notebook. Use a GPU runtime for notebooks 1 through 4.
 
@@ -69,6 +71,8 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | 3 | The default `max_steps` is a short demo. Raise it for a fuller fine-tune. |
 | 4 | OLMo 2 1B can load on one GPU. Full pretraining needs a multi-GPU machine. |
 | 5 | Set `OPENAI_API_KEY` in the environment, `.env`, or Colab secrets. |
+| 6 | Downloads `Qwen/Qwen2.5-0.5B-Instruct`. The gold answer is used only in the grade cell. |
+| 7 | No model and no API key. |
 | Colab | The first code cell installs the latest packages into the running kernel with uv. An existing torch build is kept. |
 
 ## Slides and background

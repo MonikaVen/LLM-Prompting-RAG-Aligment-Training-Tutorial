@@ -15,4 +15,4 @@ The router has two tools:
 
 This notebook needs `OPENAI_API_KEY`. It does not load a local GPU model.
 
-Back to the [introduction](../Introduction.md)
+Next: [Reasoning algorithms](06-reasoning.md)

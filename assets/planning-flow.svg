@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-labelledby="title desc">
+  <title id="title">Planning and search</title>
+  <desc id="desc">A star finds a shortest grid path, MCTS chooses one action, HTN decomposes a delivery, and replanning drops a blocked road.</desc>
+  <rect width="900" height="210" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="34" fill="#0f172a" font-size="18" font-weight="700">Search and planning without a model call</text>
+    <g>
+      <rect x="28" y="62" width="190" height="92" rx="12" fill="#4c1d95"/>
+      <text x="123" y="100" fill="#fff" font-size="14" font-weight="700">A*</text>
+      <text x="123" y="122" fill="#ddd6fe" font-size="12">Shortest grid path</text>
+    </g>
+    <g>
+      <rect x="246" y="62" width="190" height="92" rx="12" fill="#2563eb"/>
+      <text x="341" y="100" fill="#fff" font-size="14" font-weight="700">MCTS</text>
+      <text x="341" y="122" fill="#dbeafe" font-size="12">One chosen action</text>
+    </g>
+    <g>
+      <rect x="464" y="62" width="190" height="92" rx="12" fill="#0f766e"/>
+      <text x="559" y="100" fill="#fff" font-size="14" font-weight="700">HTN</text>
+      <text x="559" y="122" fill="#ccfbf1" font-size="12">Decompose deliver</text>
+    </g>
+    <g>
+      <rect x="682" y="62" width="190" height="92" rx="12" fill="#0f172a"/>
+      <text x="777" y="100" fill="#fff" font-size="14" font-weight="700">Replan</text>
+      <text x="777" y="122" fill="#cbd5e1" font-size="12">Drop a closed road</text>
+    </g>
+    <text x="450" y="186" fill="#64748b" font-size="12">These procedures read the task state. They do not ask a model to invent the plan.</text>
+  </g>
+</svg>

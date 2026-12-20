@@ -12,6 +12,8 @@ Read one short page for the notebook you are running. The older long page mixed 
 | [3-Mistral-7B-Align-QLoRA.ipynb](3-Mistral-7B-Align-QLoRA.ipynb) | [Alignment with LoRA and QLoRA](notes/03-alignment.md) |
 | [4-OLMO-LLM-Training.ipynb](4-OLMO-LLM-Training.ipynb) | [Building and training a language model](notes/04-training.md) |
 | [5-Agentic-AI.ipynb](5-Agentic-AI.ipynb) | [A small document agent](notes/05-agents.md) |
+| [6-Reasoning-Algorithms.ipynb](6-Reasoning-Algorithms.ipynb) | [Reasoning algorithms](notes/06-reasoning.md) |
+| [7-Planning-Algorithms.ipynb](7-Planning-Algorithms.ipynb) | [Planning algorithms](notes/07-planning.md) |
 
 ## Questions
 

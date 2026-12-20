@@ -18,6 +18,12 @@
 9. Jiang et al., Mistral 7B (2023). https://arxiv.org/abs/2310.06825
 10. Groeneveld et al., OLMo (2024). https://arxiv.org/abs/2402.00838
 11. OLMo 2 (2024). https://arxiv.org/abs/2501.00656
+12. Wang et al., Self-Consistency (2023). https://arxiv.org/abs/2203.11171
+13. Yao et al., Tree of Thoughts (2023). https://arxiv.org/abs/2305.10601
+14. Dhuliawala et al., Chain-of-Verification (2023). https://arxiv.org/abs/2309.11495
+15. Hart, Nilsson, and Raphael, A* (1968). https://doi.org/10.1109/TSSC.1968.300136
+16. Kocsis and Szepesvári, MCTS (2006). https://doi.org/10.1007/11871842_29
+17. Nau et al., SHOP2 HTN planning (2003). https://doi.org/10.1613/jair.1141
 
 ## Further papers
 
@@ -32,7 +38,7 @@
 ## Open weights and datasets
 
 - GPT-2, BERT, GPT-J, T5, BLOOM, OPT, and FLAN-T5 are earlier public checkpoints.
-- Mistral 7B and OLMo 2 1B are the models loaded in this tutorial.
+- Mistral 7B, OLMo 2 1B, and Qwen2.5 0.5B Instruct are the models loaded in this tutorial.
 - Llama and Qwen are widely used open-weight families. Check the model card for license and access terms.
 - Dolma, Common Crawl, and The Pile are common pretraining sources.
 
