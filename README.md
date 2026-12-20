@@ -18,7 +18,7 @@ Work through the notebooks in order. Notebooks 0 and 6-13 run on CPU. Notebooks 
 | 1 | [1-Mistral-7B-Effective-Prompt.ipynb](1-Mistral-7B-Effective-Prompt.ipynb) | Compare a plain prompt, instruction tags, and chain-of-thought | GPU |
 | 2 | [2-Mistral-7B-RAG-Html.ipynb](2-Mistral-7B-RAG-Html.ipynb) | Retrieve passages from web pages, then answer from that context | GPU |
 | 3 | [3-Mistral-7B-Align-QLoRA.ipynb](3-Mistral-7B-Align-QLoRA.ipynb) | Align Mistral 7B to the ViGGO task with QLoRA | GPU, longer run |
-| 4 | [4-OLMO-LLM-Training.ipynb](4-OLMO-LLM-Training.ipynb) | Load OLMo 2 1B and inspect a real pretraining launch path | GPU for generation |
+| 4 | [4-OLMO-LLM-Training.ipynb](4-OLMO-LLM-Training.ipynb) | Load OLMo 2 1B, build a Wikipedia data loader, and inspect a real pretraining launch path | GPU for generation |
 | 5 | [5-Agentic-AI.ipynb](5-Agentic-AI.ipynb) | Route a question over one paper to summary or retrieval | `OPENAI_API_KEY` |
 | 6 | [6-Reasoning-Algorithms.ipynb](6-Reasoning-Algorithms.ipynb) | Compare belief update, voting, tree search, and verification | CPU |
 | 7 | [7-Planning-Algorithms.ipynb](7-Planning-Algorithms.ipynb) | Run A*, MCTS, HTN planning, and replanning | CPU |
