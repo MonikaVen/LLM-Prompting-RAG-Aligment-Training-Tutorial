@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="title desc">
+  <title id="title">QLoRA alignment flow</title>
+  <desc id="desc">Load a 4-bit base model, attach LoRA adapters, train on ViGGO, then compare answers before and after alignment.</desc>
+  <rect width="900" height="230" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="28" y="36" fill="#0f172a" font-size="18" font-weight="700">QLoRA keeps the base model frozen</text>
+    <text x="28" y="58" fill="#475569" font-size="13">4-bit weights stay fixed. Only the small LoRA adapters are trained.</text>
+
+    <rect x="28" y="82" width="250" height="112" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="48" y="112" fill="#4c1d95" font-size="14" font-weight="700">1. Quantize</text>
+    <text x="48" y="138" fill="#334155" font-size="13">Load Mistral 7B in 4-bit NF4.</text>
+    <text x="48" y="160" fill="#334155" font-size="13">This is the frozen base model.</text>
+
+    <rect x="324" y="82" width="250" height="112" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="344" y="112" fill="#4c1d95" font-size="14" font-weight="700">2. Attach adapters</text>
+    <text x="344" y="138" fill="#334155" font-size="13">Add LoRA to attention and</text>
+    <text x="344" y="160" fill="#334155" font-size="13">MLP projection layers.</text>
+
+    <rect x="620" y="82" width="252" height="112" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="640" y="112" fill="#4c1d95" font-size="14" font-weight="700">3. Train and compare</text>
+    <text x="640" y="138" fill="#334155" font-size="13">Fit ViGGO meaning records,</text>
+    <text x="640" y="160" fill="#334155" font-size="13">then rerun the same prompt.</text>
+  </g>
+</svg>

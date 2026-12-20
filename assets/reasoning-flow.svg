@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="title desc">
+  <title id="title">Reasoning procedures</title>
+  <desc id="desc">Direct answer, chain of thought, self-consistency, tree of thoughts, and verification on one withheld task.</desc>
+  <rect width="900" height="230" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="28" y="36" fill="#0f172a" font-size="18" font-weight="700">Same task, five reasoning procedures</text>
+    <text x="28" y="58" fill="#475569" font-size="13">The gold answer stays out of the solver. Grade only after the procedure stops.</text>
+    <g>
+      <rect x="28" y="82" width="156" height="112" rx="12" fill="#4c1d95"/>
+      <text x="106" y="124" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Direct</text>
+      <text x="106" y="148" text-anchor="middle" fill="#ddd6fe" font-size="12">One answer call</text>
+    </g>
+    <g>
+      <rect x="200" y="82" width="156" height="112" rx="12" fill="#5b21b6"/>
+      <text x="278" y="124" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Chain of thought</text>
+      <text x="278" y="148" text-anchor="middle" fill="#ddd6fe" font-size="12">Step by step</text>
+    </g>
+    <g>
+      <rect x="372" y="82" width="156" height="112" rx="12" fill="#2563eb"/>
+      <text x="450" y="124" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Self-consistency</text>
+      <text x="450" y="148" text-anchor="middle" fill="#dbeafe" font-size="12">Vote over samples</text>
+    </g>
+    <g>
+      <rect x="544" y="82" width="156" height="112" rx="12" fill="#0f766e"/>
+      <text x="622" y="124" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Tree of thoughts</text>
+      <text x="622" y="148" text-anchor="middle" fill="#ccfbf1" font-size="12">Branch and judge</text>
+    </g>
+    <g>
+      <rect x="716" y="82" width="156" height="112" rx="12" fill="#0f172a"/>
+      <text x="794" y="124" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Verify</text>
+      <text x="794" y="148" text-anchor="middle" fill="#cbd5e1" font-size="12">Keep or revise</text>
+    </g>
+  </g>
+</svg>

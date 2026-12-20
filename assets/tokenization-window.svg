@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-labelledby="title desc">
+  <title id="title">Sliding window next-token examples</title>
+  <desc id="desc">A token window is the input, and the same window shifted by one token is the target.</desc>
+  <rect width="860" height="250" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="28" y="36" fill="#0f172a" font-size="18" font-weight="700">Next-token training pair</text>
+    <text x="28" y="60" fill="#475569" font-size="13">The model sees x and learns to predict the following token in y.</text>
+
+    <text x="28" y="104" fill="#334155" font-size="13" font-weight="700">x</text>
+    <g>
+      <rect x="64" y="82" width="120" height="36" rx="8" fill="#4c1d95"/>
+      <text x="124" y="105" text-anchor="middle" fill="#fff" font-size="14">The</text>
+      <rect x="196" y="82" width="120" height="36" rx="8" fill="#5b21b6"/>
+      <text x="256" y="105" text-anchor="middle" fill="#fff" font-size="14">Adventures</text>
+      <rect x="328" y="82" width="120" height="36" rx="8" fill="#6d28d9"/>
+      <text x="388" y="105" text-anchor="middle" fill="#fff" font-size="14">of</text>
+      <rect x="460" y="82" width="120" height="36" rx="8" fill="#7c3aed"/>
+      <text x="520" y="105" text-anchor="middle" fill="#fff" font-size="14">Tom</text>
+    </g>
+
+    <text x="28" y="164" fill="#334155" font-size="13" font-weight="700">y</text>
+    <g>
+      <rect x="64" y="142" width="120" height="36" rx="8" fill="#1d4ed8"/>
+      <text x="124" y="165" text-anchor="middle" fill="#fff" font-size="14">Adventures</text>
+      <rect x="196" y="142" width="120" height="36" rx="8" fill="#2563eb"/>
+      <text x="256" y="165" text-anchor="middle" fill="#fff" font-size="14">of</text>
+      <rect x="328" y="142" width="120" height="36" rx="8" fill="#3b82f6"/>
+      <text x="388" y="165" text-anchor="middle" fill="#fff" font-size="14">Tom</text>
+      <rect x="460" y="142" width="120" height="36" rx="8" fill="#0f766e"/>
+      <text x="520" y="165" text-anchor="middle" fill="#fff" font-size="14">Sawyer</text>
+    </g>
+
+    <text x="620" y="120" fill="#334155" font-size="13">Shift by one token</text>
+    <path d="M600 132h70" stroke="#0f766e" stroke-width="2" fill="none"/>
+    <path d="M662 126l12 6-12 6" fill="#0f766e"/>
+    <text x="28" y="220" fill="#64748b" font-size="12">Notebook 0 builds many of these windows from pg74.txt, then turns token IDs into embeddings.</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230" role="img" aria-labelledby="title desc">
+  <title id="title">Document agent router</title>
+  <desc id="desc">A question about one paper is routed to either a summary index or a vector index.</desc>
+  <rect width="860" height="230" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="430" y="34" fill="#0f172a" font-size="18" font-weight="700">The router picks one query engine</text>
+    <rect x="40" y="78" width="180" height="88" rx="12" fill="#0f172a"/>
+    <text x="130" y="116" fill="#fff" font-size="14" font-weight="700">Question</text>
+    <text x="130" y="138" fill="#cbd5e1" font-size="12">About one paper</text>
+
+    <rect x="300" y="78" width="180" height="88" rx="12" fill="#4c1d95"/>
+    <text x="390" y="116" fill="#fff" font-size="14" font-weight="700">Router</text>
+    <text x="390" y="138" fill="#ddd6fe" font-size="12">Summary or facts?</text>
+
+    <rect x="580" y="52" width="230" height="64" rx="12" fill="#2563eb"/>
+    <text x="695" y="80" fill="#fff" font-size="14" font-weight="700">Summary index</text>
+    <text x="695" y="100" fill="#dbeafe" font-size="12">Whole-paper questions</text>
+
+    <rect x="580" y="128" width="230" height="64" rx="12" fill="#0f766e"/>
+    <text x="695" y="156" fill="#fff" font-size="14" font-weight="700">Vector index</text>
+    <text x="695" y="176" fill="#ccfbf1" font-size="12">Specific fact lookup</text>
+
+    <path d="M220 122h80" stroke="#64748b" stroke-width="2" fill="none"/>
+    <path d="M480 110c40-20 60-28 100-28" stroke="#64748b" stroke-width="2" fill="none"/>
+    <path d="M480 134c40 20 60 28 100 28" stroke="#64748b" stroke-width="2" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+# A small document agent
+
+Notebook: [5-Agentic-AI.ipynb](../5-Agentic-AI.ipynb)
+
+![Document agent router](../assets/agent-router.svg)
+
+An agent chooses an action from the question, then uses a tool. This notebook builds a router over one paper, *Attention Is All You Need*.
+
+The router has two tools:
+
+- A summary index, for questions that ask for the main idea.
+- A vector index, for questions that ask for a specific fact.
+
+`LLMSingleSelector` picks the tool. The notebook asks three questions, including one in Lithuanian, so you can see the chosen route and the answer.
+
+This notebook needs `OPENAI_API_KEY`. It does not load a local GPU model.
+
+Next: [Reasoning algorithms](06-reasoning.md)

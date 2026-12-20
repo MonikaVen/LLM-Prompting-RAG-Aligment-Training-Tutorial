@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230" role="img" aria-labelledby="title desc">
+  <title id="title">Three prompting styles</title>
+  <desc id="desc">Compare a plain prompt, Mistral instruction tags, and a chain-of-thought prompt.</desc>
+  <rect width="860" height="230" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="28" y="36" fill="#0f172a" font-size="18" font-weight="700">Same model, three prompt shapes</text>
+    <g>
+      <rect x="28" y="58" width="250" height="140" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="48" y="88" fill="#4c1d95" font-size="14" font-weight="700">Plain prompt</text>
+      <text x="48" y="116" fill="#334155" font-size="13">Print hello world</text>
+      <text x="48" y="136" fill="#334155" font-size="13">in Python, C, and C++.</text>
+      <text x="48" y="172" fill="#64748b" font-size="12">No role or format cue.</text>
+    </g>
+    <g>
+      <rect x="304" y="58" width="250" height="140" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="324" y="88" fill="#4c1d95" font-size="14" font-weight="700">Instruction tags</text>
+      <text x="324" y="116" fill="#334155" font-size="13">[INST] Print hello</text>
+      <text x="324" y="136" fill="#334155" font-size="13">world ... [/INST]</text>
+      <text x="324" y="172" fill="#64748b" font-size="12">Marks the user turn.</text>
+    </g>
+    <g>
+      <rect x="580" y="58" width="252" height="140" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="600" y="88" fill="#4c1d95" font-size="14" font-weight="700">Chain-of-thought</text>
+      <text x="600" y="116" fill="#334155" font-size="13">Think step by step,</text>
+      <text x="600" y="136" fill="#334155" font-size="13">then give the number.</text>
+      <text x="600" y="172" fill="#64748b" font-size="12">Asks for the reasoning.</text>
+    </g>
+  </g>
+</svg>
