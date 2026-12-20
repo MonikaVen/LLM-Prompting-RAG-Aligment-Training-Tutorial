@@ -23,6 +23,7 @@ Read one short page for the notebook you are running. Setup, the notebook order,
 | [15-Confirmation-And-Retry.ipynb](15-Confirmation-And-Retry.ipynb) | [Confirmation and retry](notes/15-confirmation-retry.md) |
 | [16-Equation-Transformer.ipynb](16-Equation-Transformer.ipynb) | [Write a transformer that reads equations](notes/16-equation-transformer.md) |
 | [17-Math-Physics-Language-Heads.ipynb](17-Math-Physics-Language-Heads.ipynb) | [Math, physics, and language heads](notes/17-routed-heads.md) |
+| [18-Efficient-Goal-Seeking.ipynb](18-Efficient-Goal-Seeking.ipynb) | [Efficient goal seeking](notes/18-goal-seeking.md) |
 
 ## Questions
 

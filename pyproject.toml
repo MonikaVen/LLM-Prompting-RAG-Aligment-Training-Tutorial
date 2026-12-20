@@ -1,7 +1,7 @@
 [project]
 name = "llm-prompting-rag-alignment-training-tutorial"
 version = "0.2.0"
-description = "Hands-on tutorial for LLM prompting, RAG, context indexing, QLoRA alignment, OLMo, agents, reasoning, planning, evaluation, preference alignment, and math, physics, and language heads."
+description = "Hands-on tutorial for LLM prompting, RAG, context indexing, QLoRA alignment, OLMo, agents, reasoning, planning, evaluation, preference alignment, math, physics, and language heads, and efficient goal seeking."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
