@@ -49,7 +49,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 - Notebook 5 needs `OPENAI_API_KEY`.
 - Notebook 3 can take a long time. The default run is a short demo; raise `max_steps` for a fuller fine-tune.
 - Notebook 4 can load OLMo 2 1B on a single GPU. Full OLMo pretraining needs a multi-GPU machine.
-- In Colab, the first code cell installs the latest packages into the running kernel with uv. If the runtime already has torch, that existing build is kept.
+- In Colab, the first code cell installs the latest packages into the running kernel with uv. If the runtime already has torch, that existing build is kept and is not pinned to a PyPI version.
 
 ## Slides and background
 
