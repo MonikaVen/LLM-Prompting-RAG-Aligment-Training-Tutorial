@@ -37,6 +37,8 @@
 28. Formal et al., SPLADE (2021). https://arxiv.org/abs/2107.05720
 29. Sarthi et al., RAPTOR (2024). https://arxiv.org/abs/2401.18059
 30. Saxton et al., Analysing Mathematical Reasoning Abilities of Neural Models (2019). https://arxiv.org/abs/1904.01557
+31. Watkins and Dayan, Q-learning (1992). https://doi.org/10.1007/BF00992698
+32. Pohl, Heuristic Search Viewed as Path Finding in a Graph (1970). https://doi.org/10.1016/0004-3702(70)90007-X
 
 ## Further papers
 

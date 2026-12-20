@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Efficient goal seeking</title>
+  <desc id="desc">Compare grid searches, split a goal into subgoals, replan after a failed drive, learn a line-world policy, and check whether the remaining distance fell.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="34" fill="#0f172a" font-size="18" font-weight="700">Reach a goal with fewer wasted steps</text>
+    <g>
+      <rect x="24" y="62" width="150" height="92" rx="12" fill="#4c1d95"/>
+      <text x="99" y="100" fill="#fff" font-size="14" font-weight="700">Compare</text>
+      <text x="99" y="122" fill="#ddd6fe" font-size="12">BFS, greedy, A*</text>
+    </g>
+    <g>
+      <rect x="198" y="62" width="150" height="92" rx="12" fill="#1d4ed8"/>
+      <text x="273" y="100" fill="#fff" font-size="14" font-weight="700">Split</text>
+      <text x="273" y="122" fill="#dbeafe" font-size="12">Subgoals, two fronts</text>
+    </g>
+    <g>
+      <rect x="372" y="62" width="150" height="92" rx="12" fill="#0f766e"/>
+      <text x="447" y="100" fill="#fff" font-size="14" font-weight="700">Replan</text>
+      <text x="447" y="122" fill="#ccfbf1" font-size="12">Failed drive, new plan</text>
+    </g>
+    <g>
+      <rect x="546" y="62" width="150" height="92" rx="12" fill="#b45309"/>
+      <text x="621" y="100" fill="#fff" font-size="14" font-weight="700">Learn</text>
+      <text x="621" y="122" fill="#ffedd5" font-size="12">Q values on a line</text>
+    </g>
+    <g>
+      <rect x="720" y="62" width="156" height="92" rx="12" fill="#9f1239"/>
+      <text x="798" y="100" fill="#fff" font-size="14" font-weight="700">Check</text>
+      <text x="798" y="122" fill="#fecdd3" font-size="12">Remaining distance</text>
+    </g>
+    <text x="450" y="190" fill="#64748b" font-size="12">Notebook 18 seeks the notebook 10 goal and prints the cost of each method.</text>
+  </g>
+</svg>

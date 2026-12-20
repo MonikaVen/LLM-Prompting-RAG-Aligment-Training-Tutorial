@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="760" viewBox="0 0 980 760" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="884" viewBox="0 0 980 884" role="img" aria-labelledby="title desc">
   <title id="title">Tutorial learning path</title>
-  <desc id="desc">Seventeen notebooks from tokenization through prompting, RAG, context indexing, QLoRA, OLMo training, OLMo fine-tuning with RLHF and DPO, a document agent, reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation with retry, a transformer that reads equations, and math, physics, and language heads.</desc>
-  <rect width="980" height="760" rx="16" fill="#f7f4ff"/>
+  <desc id="desc">Eighteen notebooks from tokenization through prompting, RAG, context indexing, QLoRA, OLMo training, OLMo fine-tuning with RLHF and DPO, a document agent, reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation with retry, a transformer that reads equations, math, physics, and language heads, and efficient goal seeking.</desc>
+  <rect width="980" height="884" rx="16" fill="#f7f4ff"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
     <g>
       <rect x="28" y="24" width="210" height="100" rx="12" fill="#4c1d95"/>
@@ -104,6 +104,12 @@
       <text x="490" y="554" fill="#ccfbf1" font-size="12">17</text>
       <text x="490" y="576" fill="#ffffff" font-size="15" font-weight="700">Math, physics, and language heads</text>
       <text x="490" y="596" fill="#ccfbf1" font-size="11">Route the input, then read quantities and operators</text>
+    </g>
+    <g>
+      <rect x="28" y="644" width="924" height="100" rx="12" fill="#9f1239"/>
+      <text x="490" y="678" fill="#fecdd3" font-size="12">18</text>
+      <text x="490" y="700" fill="#ffffff" font-size="15" font-weight="700">Goal seeking</text>
+      <text x="490" y="720" fill="#fecdd3" font-size="11">Compare searches, replan, and check progress</text>
     </g>
   </g>
 </svg>
