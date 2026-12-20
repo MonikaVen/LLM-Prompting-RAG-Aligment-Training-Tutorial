@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Lithuanian LLM pretraining</title>
+  <desc id="desc">Stream nine Lithuanian datasets, filter and deduplicate them, train a Lithuanian tokenizer, size the model from the token count, then pretrain a Llama-style decoder with a warmup-stable-decay schedule.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="34" fill="#0f172a" font-size="18" font-weight="700">From Lithuanian text to a sized and trained decoder</text>
+    <g>
+      <rect x="24" y="62" width="160" height="92" rx="12" fill="#4c1d95"/>
+      <text x="104" y="100" fill="#fff" font-size="14" font-weight="700">Nine sources</text>
+      <text x="104" y="122" fill="#ddd6fe" font-size="12">Wiki, PDFs, web</text>
+    </g>
+    <g>
+      <rect x="198" y="62" width="160" height="92" rx="12" fill="#1d4ed8"/>
+      <text x="278" y="100" fill="#fff" font-size="14" font-weight="700">Filter and dedup</text>
+      <text x="278" y="122" fill="#dbeafe" font-size="12">Rules, PII, MinHash</text>
+    </g>
+    <g>
+      <rect x="372" y="62" width="160" height="92" rx="12" fill="#0f766e"/>
+      <text x="452" y="100" fill="#fff" font-size="14" font-weight="700">Tokenizer</text>
+      <text x="452" y="122" fill="#ccfbf1" font-size="12">Lithuanian BPE</text>
+    </g>
+    <g>
+      <rect x="546" y="62" width="160" height="92" rx="12" fill="#b45309"/>
+      <text x="626" y="100" fill="#fff" font-size="14" font-weight="700">Size the model</text>
+      <text x="626" y="122" fill="#fef3c7" font-size="12">20 tokens per parameter</text>
+    </g>
+    <g>
+      <rect x="720" y="62" width="156" height="92" rx="12" fill="#9f1239"/>
+      <text x="798" y="100" fill="#fff" font-size="14" font-weight="700">Pretrain</text>
+      <text x="798" y="122" fill="#fecdd3" font-size="12">WSD, bits per byte</text>
+    </g>
+    <text x="450" y="190" fill="#64748b" font-size="12">Notebook 23 sizes a 2.7B model for the full corpus and trains the same recipe at CPU scale.</text>
+  </g>
+</svg>

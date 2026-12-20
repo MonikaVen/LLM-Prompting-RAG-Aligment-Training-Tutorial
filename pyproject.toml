@@ -1,7 +1,7 @@
 [project]
 name = "llm-prompting-rag-alignment-training-tutorial"
 version = "0.2.0"
-description = "Hands-on tutorial for LLM prompting, RAG, context indexing, QLoRA alignment, OLMo, agents, reasoning, planning, evaluation, preference alignment, math, physics, and language heads, efficient goal seeking, contemporary open-weight clones, a JEPA world model, math, language, and business heads, and a small operator language model."
+description = "Hands-on tutorial for LLM prompting, RAG, context indexing, QLoRA alignment, OLMo, agents, reasoning, planning, evaluation, preference alignment, math, physics, and language heads, efficient goal seeking, contemporary open-weight clones, a JEPA world model, math, language, and business heads, a small operator language model, and Lithuanian LLM pretraining."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -28,6 +28,7 @@ dependencies = [
     "tiktoken",
     "torch",
     "transformers",
+    "zstandard>=0.26.0",
 ]
 
 [tool.uv]

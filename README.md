@@ -10,7 +10,7 @@ The repository name keeps the original spelling `Aligment`. The notebooks below 
 
 ![Tutorial learning path](assets/learning-path.svg)
 
-Work through the notebooks in order. Notebooks 01, 04, 07, and 09-22 run on CPU. Notebooks 02, 03, 05, and 06 need a GPU. Notebook 08 needs an OpenAI API key.
+Work through the notebooks in order. Notebooks 01, 04, 07, and 09-23 run on CPU. Notebooks 02, 03, 05, and 06 need a GPU. Notebook 08 needs an OpenAI API key.
 
 | Step | Notebook | What you do | Needs |
 | --- | --- | --- | --- |
@@ -36,6 +36,7 @@ Work through the notebooks in order. Notebooks 01, 04, 07, and 09-22 run on CPU.
 | 20 | [20-JEPA-World-Model.ipynb](20-JEPA-World-Model.ipynb) | Train a JEPA on grid frames, predict the next latent, and plan toward a goal frame | CPU |
 | 21 | [21-Math-Language-Business-Heads.ipynb](21-Math-Language-Business-Heads.ipynb) | Route math, language, and SEC business strings to separate heads and inspect business attention | CPU |
 | 22 | [22-Operator-Language-Model.ipynb](22-Operator-Language-Model.ipynb) | Train a small operator model on three PDEs, read the equation, and correct the prediction | CPU |
+| 23 | [23-Lithuanian-LLM-Pretraining.ipynb](23-Lithuanian-LLM-Pretraining.ipynb) | Clean nine Lithuanian datasets, size the model from the token count, and pretrain a Llama-style decoder | CPU |
 
 Open a notebook in Colab from the badge at the top of that notebook. Those badges open the files on `main`. Use a GPU runtime for notebooks 02, 03, 05, and 06.
 
@@ -101,6 +102,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | 20 | No pretrained model and no API key. The JEPA and the latent world model train on CPU. |
 | 21 | Streams math and arXiv rows, and downloads SEC company facts. The router and the three heads train on CPU. |
 | 22 | No pretrained model and no API key. The operator model trains on simulated periodic fields on CPU. |
+| 23 | Streams about 10 MB from nine Lithuanian datasets. No API key. The gated Lithuanian sets in the table need `HF_TOKEN` and are not loaded. The decoder trains on CPU in about 5 minutes. |
 | Colab | The first code cell installs the latest packages into the running kernel with uv. An existing torch build is kept. |
 
 ## Slides and background
@@ -124,6 +126,10 @@ Copy `.env.example` to `.env` if you want local environment variables.
 - I-JEPA: https://arxiv.org/abs/2301.08243
 - V-JEPA 2: https://arxiv.org/abs/2506.09985
 - Operator Language Model: https://arxiv.org/abs/2612.22806
+- Chinchilla: https://arxiv.org/abs/2203.15556
+- Scaling data-constrained language models: https://arxiv.org/abs/2305.16264
+- FineWeb-2: https://arxiv.org/abs/2506.20920
+- HPLT 2.0: https://arxiv.org/abs/2503.10267
 
 ## Data
 
@@ -144,5 +150,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | `openai/gsm8k`, `HuggingFaceH4/MATH-500`, `cais/mmlu` | Notebook 19 |
 | Generated 8 by 8 grid frames | Notebook 20 |
 | Simulated heat, advection, and advection-diffusion fields | Notebook 22 |
+| Lithuanian `wikimedia/wikipedia`, `wikimedia/wikisource`, `Helsinki-NLP/europarl`, `HuggingFaceFW/finepdfs`, `HuggingFaceFW/fineweb-2`, `HPLT/HPLT2.0_cleaned`, `cis-lmu/GlotCC-V1`, `allenai/c4`, `Viet-Mistral/CulturaY` | Notebook 23 |
+| `jumelet/multiblimp`, `lit` | Notebook 23 |
 
 The full paper and dataset list is in [notes/references.md](notes/references.md).
