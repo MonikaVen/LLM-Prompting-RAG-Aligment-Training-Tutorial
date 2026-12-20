@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1256" viewBox="0 0 980 1256" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1380" viewBox="0 0 980 1380" role="img" aria-labelledby="title desc">
   <title id="title">Tutorial learning path</title>
-  <desc id="desc">Twenty-one notebooks from tokenization through prompting, RAG, context indexing, QLoRA, OLMo training, OLMo fine-tuning with RLHF and DPO, a document agent, reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation with retry, a transformer that reads equations, math, physics, and language heads, efficient goal seeking, a contemporary open-weight clone, a JEPA world model, and math, language, and business heads.</desc>
-  <rect width="980" height="1256" rx="16" fill="#f7f4ff"/>
+  <desc id="desc">Twenty-two notebooks from tokenization through prompting, RAG, context indexing, QLoRA, OLMo training, OLMo fine-tuning with RLHF and DPO, a document agent, reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation with retry, a transformer that reads equations, math, physics, and language heads, efficient goal seeking, a contemporary open-weight clone, a JEPA world model, math, language, and business heads, and a small operator language model.</desc>
+  <rect width="980" height="1380" rx="16" fill="#f7f4ff"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
     <g>
       <rect x="28" y="24" width="210" height="100" rx="12" fill="#4c1d95"/>
@@ -128,6 +128,12 @@
       <text x="490" y="1050" fill="#dbeafe" font-size="12">21</text>
       <text x="490" y="1072" fill="#ffffff" font-size="15" font-weight="700">Math, language, and business heads</text>
       <text x="490" y="1092" fill="#dbeafe" font-size="11">Route SEC revenue and profit strings to a business head</text>
+    </g>
+    <g>
+      <rect x="28" y="1140" width="924" height="100" rx="12" fill="#9f1239"/>
+      <text x="490" y="1174" fill="#fecdd3" font-size="12">22</text>
+      <text x="490" y="1196" fill="#ffffff" font-size="15" font-weight="700">Operator language model</text>
+      <text x="490" y="1216" fill="#fecdd3" font-size="11">Predict a PDE field, then correct it with the equation</text>
     </g>
   </g>
 </svg>
