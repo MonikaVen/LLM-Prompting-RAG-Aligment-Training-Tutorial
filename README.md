@@ -23,6 +23,27 @@ Work through the notebooks in order. Notebook 0 runs on CPU. Notebooks 1-4 need 
 
 Open a notebook in Colab from the badge at the top of that notebook. Use a GPU runtime for notebooks 1 through 4.
 
+Each notebook shows an expected first result under that result cell. Matching background notes are in [Introduction.md](Introduction.md).
+
+## How much GPU VRAM do I really need?
+
+Start with the weights:
+
+```text
+weight memory ≈ precision bytes × number of parameters
+```
+
+| Precision | Bytes per parameter |
+| --- | --- |
+| float32 | 4 |
+| float16 or bfloat16 | 2 |
+| int8 | 1 |
+| 4-bit | 0.5 |
+
+Mistral 7B has 7,248,023,552 parameters. In bfloat16 the weights are 14.50 GB. In 4-bit the packed weights are about 3.62 GB, and the notebooks still need extra memory for the runtime and the generation cache. OLMo 2 1B has 1,484,916,736 parameters, about 2.97 GB in float16.
+
+Training adds gradients and optimizer state for every parameter that is updated. QLoRA keeps the 4-bit base frozen and trains only the adapters. The full calculation, including key-value cache, is in [notes/gpu-vram.md](notes/gpu-vram.md).
+
 ## Setup
 
 Python 3.11 or newer is required. This project uses [uv](https://docs.astral.sh/uv/).
@@ -54,6 +75,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 
 - Slides: [Canva deck](https://www.canva.com/design/DAGBJ2Rzgv8/ob5MPDkmOMoziqH22qtKoA/view)
 - Background notes: [Introduction.md](Introduction.md)
+- GPU memory question: [notes/gpu-vram.md](notes/gpu-vram.md)
 - Mistral 7B: https://arxiv.org/abs/2310.06825
 - Chain-of-thought prompting: https://arxiv.org/abs/2201.11903
 - RAG: https://arxiv.org/abs/2005.11401

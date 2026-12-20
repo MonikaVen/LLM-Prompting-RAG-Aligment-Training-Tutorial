@@ -1,0 +1,39 @@
+# Papers, books, and datasets
+
+## Books
+
+- Jurafsky and Martin, *Speech and Language Processing*.
+- Sebastian Raschka, *Build a Large Language Model (From Scratch)*.
+
+## Papers used by the notebooks
+
+1. Vaswani et al., Attention Is All You Need (2017). https://arxiv.org/abs/1706.03762
+2. Radford et al., Improving Language Understanding by Generative Pre-Training (2018). https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
+3. Devlin et al., BERT (2019). https://arxiv.org/abs/1810.04805
+4. Brown et al., Language Models are Few-Shot Learners (2020). https://arxiv.org/abs/2005.14165
+5. Lewis et al., Retrieval-Augmented Generation (2020). https://arxiv.org/abs/2005.11401
+6. Wei et al., Chain-of-Thought Prompting (2022). https://arxiv.org/abs/2201.11903
+7. Hu et al., LoRA (2021). https://arxiv.org/abs/2106.09685
+8. Dettmers et al., QLoRA (2023). https://arxiv.org/abs/2305.14314
+9. Jiang et al., Mistral 7B (2023). https://arxiv.org/abs/2310.06825
+10. Groeneveld et al., OLMo (2024). https://arxiv.org/abs/2402.00838
+11. OLMo 2 (2024). https://arxiv.org/abs/2501.00656
+
+## Further papers
+
+- Raffel et al., T5 (2020). https://arxiv.org/abs/1910.10683
+- Radford et al., GPT-2 (2019). https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+- Tay et al., Efficient Transformers: A Survey (2020). https://arxiv.org/abs/2009.06732
+- Kaplan et al., Scaling Laws for Neural Language Models (2020). https://arxiv.org/abs/2001.08361
+- Touvron et al., LLaMA (2023). https://arxiv.org/abs/2302.13971
+- Rafailov et al., Direct Preference Optimization (2023). https://arxiv.org/abs/2305.18290
+- Ziegler et al., Learning to Summarize with Human Feedback (2020). https://arxiv.org/abs/2009.01325
+
+## Open weights and datasets
+
+- GPT-2, BERT, GPT-J, T5, BLOOM, OPT, and FLAN-T5 are earlier public checkpoints.
+- Mistral 7B and OLMo 2 1B are the models loaded in this tutorial.
+- Llama and Qwen are widely used open-weight families. Check the model card for license and access terms.
+- Dolma, Common Crawl, and The Pile are common pretraining sources.
+
+Back to the [introduction](../Introduction.md)
