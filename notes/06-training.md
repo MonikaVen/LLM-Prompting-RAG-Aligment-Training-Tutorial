@@ -1,6 +1,6 @@
 # Building and training a language model
 
-Notebook: [05-OLMO-LLM-Training.ipynb](../05-OLMO-LLM-Training.ipynb)
+Notebook: [06-OLMO-LLM-Training.ipynb](../06-OLMO-LLM-Training.ipynb)
 
 ![From tokens to the next token](../assets/transformer-stack.svg)
 
@@ -32,4 +32,4 @@ Papers:
 - OLMo: https://arxiv.org/abs/2402.00838
 - OLMo 2: https://arxiv.org/abs/2501.00656
 
-Next: [Fine-tune OLMo with SFT, RLHF, and DPO](06-olmo-finetune.md)
+Next: [Fine-tune OLMo with SFT, RLHF, and DPO](07-olmo-finetune.md)

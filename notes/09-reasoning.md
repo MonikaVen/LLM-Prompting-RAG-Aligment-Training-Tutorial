@@ -1,6 +1,6 @@
 # Reasoning algorithms
 
-Notebook: [08-Reasoning-Algorithms.ipynb](../08-Reasoning-Algorithms.ipynb)
+Notebook: [09-Reasoning-Algorithms.ipynb](../09-Reasoning-Algorithms.ipynb)
 
 ![Reasoning procedures](../assets/reasoning-flow.svg)
 
@@ -36,4 +36,4 @@ Papers:
 - Chain-of-verification: https://arxiv.org/abs/2309.11495
 - Bayes: https://doi.org/10.1098/rstl.1763.0053
 
-Next: [Planning algorithms](09-planning.md)
+Next: [Planning algorithms](10-planning.md)

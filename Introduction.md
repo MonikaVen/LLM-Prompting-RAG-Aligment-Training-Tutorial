@@ -9,18 +9,19 @@ Read one short page for the notebook you are running. The older long page mixed 
 | [01-Tokenizer-Use.ipynb](01-Tokenizer-Use.ipynb) | [Tokenization and next-token windows](notes/01-tokenization.md) |
 | [02-Mistral-7B-Effective-Prompt.ipynb](02-Mistral-7B-Effective-Prompt.ipynb) | [Prompting and chain-of-thought](notes/02-prompting.md) |
 | [03-Mistral-7B-RAG-Html.ipynb](03-Mistral-7B-RAG-Html.ipynb) | [Retrieval-augmented generation](notes/03-rag.md) |
-| [04-Mistral-7B-Align-QLoRA.ipynb](04-Mistral-7B-Align-QLoRA.ipynb) | [Alignment with LoRA and QLoRA](notes/04-alignment.md) |
-| [05-OLMO-LLM-Training.ipynb](05-OLMO-LLM-Training.ipynb) | [Building and training a language model](notes/05-training.md) |
-| [06-OLMo-Finetune-RLHF-DPO.ipynb](06-OLMo-Finetune-RLHF-DPO.ipynb) | [Fine-tune OLMo with SFT, RLHF, and DPO](notes/06-olmo-finetune.md) |
-| [07-Agentic-AI.ipynb](07-Agentic-AI.ipynb) | [A small document agent](notes/07-agents.md) |
-| [08-Reasoning-Algorithms.ipynb](08-Reasoning-Algorithms.ipynb) | [Reasoning algorithms](notes/08-reasoning.md) |
-| [09-Planning-Algorithms.ipynb](09-Planning-Algorithms.ipynb) | [Planning algorithms](notes/09-planning.md) |
-| [10-Generation-And-Evaluation.ipynb](10-Generation-And-Evaluation.ipynb) | [Generation settings and evaluation](notes/10-evaluation.md) |
-| [11-Preference-Alignment.ipynb](11-Preference-Alignment.ipynb) | [Preference alignment](notes/11-preference.md) |
-| [12-Agent-Loop.ipynb](12-Agent-Loop.ipynb) | [Agent loop](notes/12-agent-loop.md) |
-| [13-Structured-Tool-Calls.ipynb](13-Structured-Tool-Calls.ipynb) | [Structured output and tool calls](notes/13-structured-tools.md) |
-| [14-Confirmation-And-Retry.ipynb](14-Confirmation-And-Retry.ipynb) | [Confirmation and retry](notes/14-confirmation-retry.md) |
-| [15-Equation-Transformer.ipynb](15-Equation-Transformer.ipynb) | [Write a transformer that reads equations](notes/15-equation-transformer.md) |
+| [04-Context-Indexing.ipynb](04-Context-Indexing.ipynb) | [Context indexing methods](notes/04-context-indexing.md) |
+| [05-Mistral-7B-Align-QLoRA.ipynb](05-Mistral-7B-Align-QLoRA.ipynb) | [Alignment with LoRA and QLoRA](notes/05-alignment.md) |
+| [06-OLMO-LLM-Training.ipynb](06-OLMO-LLM-Training.ipynb) | [Building and training a language model](notes/06-training.md) |
+| [07-OLMo-Finetune-RLHF-DPO.ipynb](07-OLMo-Finetune-RLHF-DPO.ipynb) | [Fine-tune OLMo with SFT, RLHF, and DPO](notes/07-olmo-finetune.md) |
+| [08-Agentic-AI.ipynb](08-Agentic-AI.ipynb) | [A small document agent](notes/08-agents.md) |
+| [09-Reasoning-Algorithms.ipynb](09-Reasoning-Algorithms.ipynb) | [Reasoning algorithms](notes/09-reasoning.md) |
+| [10-Planning-Algorithms.ipynb](10-Planning-Algorithms.ipynb) | [Planning algorithms](notes/10-planning.md) |
+| [11-Generation-And-Evaluation.ipynb](11-Generation-And-Evaluation.ipynb) | [Generation settings and evaluation](notes/11-evaluation.md) |
+| [12-Preference-Alignment.ipynb](12-Preference-Alignment.ipynb) | [Preference alignment](notes/12-preference.md) |
+| [13-Agent-Loop.ipynb](13-Agent-Loop.ipynb) | [Agent loop](notes/13-agent-loop.md) |
+| [14-Structured-Tool-Calls.ipynb](14-Structured-Tool-Calls.ipynb) | [Structured output and tool calls](notes/14-structured-tools.md) |
+| [15-Confirmation-And-Retry.ipynb](15-Confirmation-And-Retry.ipynb) | [Confirmation and retry](notes/15-confirmation-retry.md) |
+| [16-Equation-Transformer.ipynb](16-Equation-Transformer.ipynb) | [Write a transformer that reads equations](notes/16-equation-transformer.md) |
 
 ## Questions
 

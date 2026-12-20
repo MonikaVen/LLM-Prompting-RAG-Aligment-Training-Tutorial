@@ -18,6 +18,8 @@ This notebook:
 
 The retriever finds passages. The generator writes the answer. Grounding the answer in retrieved text reduces invented facts when the question depends on a specific page.
 
+Notebook 04 compares the index methods behind that retrieval step: sentence chunks, fixed windows, BM25, embeddings, hybrid ranking, a metadata filter, and a parent-child index.
+
 Paper: https://arxiv.org/abs/2005.11401
 
-Next: [Alignment with LoRA and QLoRA](04-alignment.md)
+Next: [Context indexing methods](04-context-indexing.md)

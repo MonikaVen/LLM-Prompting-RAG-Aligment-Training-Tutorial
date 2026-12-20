@@ -1,6 +1,6 @@
 # Write a transformer that reads equations
 
-Notebook: [15-Equation-Transformer.ipynb](../15-Equation-Transformer.ipynb)
+Notebook: [16-Equation-Transformer.ipynb](../16-Equation-Transformer.ipynb)
 
 ![Equation transformer](../assets/equation-transformer.svg)
 

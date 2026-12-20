@@ -24,6 +24,6 @@ Training pairs are a window of token IDs and the same window shifted by one toke
 
 An embedding table turns each token ID into a vector. A positional embedding adds where the token sits in the sequence. The notebook prints the resulting tensor shapes.
 
-The later notebook [Write a transformer that reads equations](15-equation-transformer.md) builds the decoder that uses those embeddings.
+The later notebook [Write a transformer that reads equations](16-equation-transformer.md) builds the decoder that uses those embeddings.
 
 Next: [Prompting and chain-of-thought](02-prompting.md)

@@ -1,6 +1,6 @@
 # Preference alignment
 
-Notebook: [11-Preference-Alignment.ipynb](../11-Preference-Alignment.ipynb)
+Notebook: [12-Preference-Alignment.ipynb](../12-Preference-Alignment.ipynb)
 
 ![Preference alignment](../assets/preference-flow.svg)
 
@@ -26,4 +26,4 @@ This is a short demonstration on one pair. A full preference tune uses a dataset
 
 Paper: https://arxiv.org/abs/2305.18290
 
-Next: [Agent loop](12-agent-loop.md)
+Next: [Agent loop](13-agent-loop.md)
