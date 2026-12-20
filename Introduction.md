@@ -19,6 +19,7 @@ Read one short page for the notebook you are running. The older long page mixed 
 | [10-Agent-Loop.ipynb](10-Agent-Loop.ipynb) | [Agent loop](notes/10-agent-loop.md) |
 | [11-Structured-Tool-Calls.ipynb](11-Structured-Tool-Calls.ipynb) | [Structured output and tool calls](notes/11-structured-tools.md) |
 | [12-Confirmation-And-Retry.ipynb](12-Confirmation-And-Retry.ipynb) | [Confirmation and retry](notes/12-confirmation-retry.md) |
+| [13-Equation-Transformer.ipynb](13-Equation-Transformer.ipynb) | [Write a transformer that reads equations](notes/13-equation-transformer.md) |
 
 ## Questions
 

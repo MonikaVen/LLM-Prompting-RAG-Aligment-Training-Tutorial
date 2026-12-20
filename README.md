@@ -2,7 +2,7 @@
 
 ![Prompting and finetuning an open-source LLM](assets/title-slide.jpg)
 
-A hands-on tutorial for prompting an LLM, adding retrieval, aligning a model with QLoRA, inspecting a fully open training stack, building a small agent, and running reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation, and retry.
+A hands-on tutorial for prompting an LLM, adding retrieval, aligning a model with QLoRA, inspecting a fully open training stack, building a small agent, and running reasoning, planning, evaluation, preference alignment, an agent loop, structured tool calls, confirmation, retry, and a transformer written to read equations.
 
 The repository name keeps the original spelling `Aligment`. The notebooks below are the current files.
 
@@ -10,7 +10,7 @@ The repository name keeps the original spelling `Aligment`. The notebooks below 
 
 ![Tutorial learning path](assets/learning-path.svg)
 
-Work through the notebooks in order. Notebooks 0 and 6-12 run on CPU. Notebooks 1-4 need a GPU. Notebook 5 needs an OpenAI API key.
+Work through the notebooks in order. Notebooks 0 and 6-13 run on CPU. Notebooks 1-4 need a GPU. Notebook 5 needs an OpenAI API key.
 
 | Step | Notebook | What you do | Needs |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ Work through the notebooks in order. Notebooks 0 and 6-12 run on CPU. Notebooks 
 | 10 | [10-Agent-Loop.ipynb](10-Agent-Loop.ipynb) | Check tool calls, keep memory, and stop on a budget | CPU |
 | 11 | [11-Structured-Tool-Calls.ipynb](11-Structured-Tool-Calls.ipynb) | Parse model JSON, run a written tool call, and reject a missing source | CPU |
 | 12 | [12-Confirmation-And-Retry.ipynb](12-Confirmation-And-Retry.ipynb) | Hold a send until it is confirmed, then retry one tool error | CPU |
+| 13 | [13-Equation-Transformer.ipynb](13-Equation-Transformer.ipynb) | Write a transformer and train it to read mathematical equations | CPU |
 
 Open a notebook in Colab from the badge at the top of that notebook. Use a GPU runtime for notebooks 1 through 4.
 
@@ -83,6 +84,7 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | 10 | No model and no API key. |
 | 11 | Downloads `Qwen/Qwen2.5-0.5B-Instruct`. The schema check runs after the model writes JSON. |
 | 12 | No model and no API key. |
+| 13 | No pretrained model and no API key. The notebook trains a small transformer on CPU. |
 | Colab | The first code cell installs the latest packages into the running kernel with uv. An existing torch build is kept. |
 
 ## Slides and background
