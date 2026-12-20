@@ -27,6 +27,8 @@
 18. Yao et al., ReAct (2022). https://arxiv.org/abs/2210.03629
 19. Greshake et al., indirect prompt injection (2023). https://arxiv.org/abs/2302.12173
 20. Rafailov et al., Direct Preference Optimization (2023). https://arxiv.org/abs/2305.18290
+21. Schick et al., Toolformer (2023). https://arxiv.org/abs/2302.04761
+22. Patil et al., Gorilla (2023). https://arxiv.org/abs/2305.15334
 
 ## Further papers
 
