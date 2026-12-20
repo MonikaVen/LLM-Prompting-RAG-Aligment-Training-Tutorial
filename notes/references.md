@@ -29,6 +29,8 @@
 20. Rafailov et al., Direct Preference Optimization (2023). https://arxiv.org/abs/2305.18290
 21. Schick et al., Toolformer (2023). https://arxiv.org/abs/2302.04761
 22. Patil et al., Gorilla (2023). https://arxiv.org/abs/2305.15334
+23. Ouyang et al., InstructGPT and RLHF (2022). https://arxiv.org/abs/2203.02155
+24. Rajpurkar et al., SQuAD (2016). https://arxiv.org/abs/1606.05250
 
 ## Further papers
 
@@ -45,5 +47,6 @@
 - Mistral 7B, OLMo 2 1B, and Qwen2.5 0.5B Instruct are the models loaded in this tutorial.
 - Llama and Qwen are widely used open-weight families. Check the model card for license and access terms.
 - Dolma, Common Crawl, and The Pile are common pretraining sources.
+- SQuAD is the question-answer dataset used by the OLMo fine-tuning notebook.
 
 Back to the [introduction](../Introduction.md)

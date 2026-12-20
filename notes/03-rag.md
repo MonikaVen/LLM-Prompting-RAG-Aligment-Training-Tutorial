@@ -1,6 +1,6 @@
 # Retrieval-augmented generation
 
-Notebook: [2-Mistral-7B-RAG-Html.ipynb](../2-Mistral-7B-RAG-Html.ipynb)
+Notebook: [03-Mistral-7B-RAG-Html.ipynb](../03-Mistral-7B-RAG-Html.ipynb)
 
 ![RAG retrieval flow](../assets/rag-flow.svg)
 
@@ -17,4 +17,4 @@ The retriever finds passages. The generator writes the answer. Grounding the ans
 
 Paper: https://arxiv.org/abs/2005.11401
 
-Next: [Alignment with LoRA and QLoRA](03-alignment.md)
+Next: [Alignment with LoRA and QLoRA](04-alignment.md)

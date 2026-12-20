@@ -33,6 +33,6 @@
     <text x="620" y="120" fill="#334155" font-size="13">Shift by one token</text>
     <path d="M600 132h70" stroke="#0f766e" stroke-width="2" fill="none"/>
     <path d="M662 126l12 6-12 6" fill="#0f766e"/>
-    <text x="28" y="220" fill="#64748b" font-size="12">Notebook 0 builds many of these windows from pg74.txt, then turns token IDs into embeddings.</text>
+    <text x="28" y="220" fill="#64748b" font-size="12">Notebook 01 builds many of these windows from pg74.txt, then turns token IDs into embeddings.</text>
   </g>
 </svg>

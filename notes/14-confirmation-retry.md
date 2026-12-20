@@ -1,6 +1,6 @@
 # Confirmation and retry
 
-Notebook: [12-Confirmation-And-Retry.ipynb](../12-Confirmation-And-Retry.ipynb)
+Notebook: [14-Confirmation-And-Retry.ipynb](../14-Confirmation-And-Retry.ipynb)
 
 ![Confirmation and retry](../assets/confirmation-retry.svg)
 
@@ -22,4 +22,4 @@ The printed memory is:
 
 A second failure would print `retry exhausted`.
 
-Next: [Write a transformer that reads equations](13-equation-transformer.md)
+Next: [Write a transformer that reads equations](15-equation-transformer.md)

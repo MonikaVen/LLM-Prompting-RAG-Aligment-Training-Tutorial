@@ -1,10 +1,10 @@
 # Write a transformer that reads equations
 
-Notebook: [13-Equation-Transformer.ipynb](../13-Equation-Transformer.ipynb)
+Notebook: [15-Equation-Transformer.ipynb](../15-Equation-Transformer.ipynb)
 
 ![Equation transformer](../assets/equation-transformer.svg)
 
-Notebook 0 stops at token IDs and embedding shapes. This notebook writes a small decoder transformer and trains it to read mathematical equations. No pretrained weights are loaded.
+Notebook 01 stops at token IDs and embedding shapes. This notebook writes a small decoder transformer and trains it to read mathematical equations. No pretrained weights are loaded.
 
 ## The equations
 
