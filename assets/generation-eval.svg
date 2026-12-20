@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Generation and evaluation</title>
+  <desc id="desc">Generation settings feed an answer. Evaluation scores the answer and checks that it is supported by the passage.</desc>
+  <rect width="900" height="220" rx="16" fill="#f8fafc"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="36" fill="#0f172a" font-size="18" font-weight="700">Generate, then score</text>
+    <g>
+      <rect x="28" y="68" width="190" height="112" rx="12" fill="#4c1d95"/>
+      <text x="123" y="112" fill="#fff" font-size="15" font-weight="700">Settings</text>
+      <text x="123" y="136" fill="#ddd6fe" font-size="12">Greedy, sample, length</text>
+    </g>
+    <g>
+      <rect x="246" y="68" width="190" height="112" rx="12" fill="#2563eb"/>
+      <text x="341" y="112" fill="#fff" font-size="15" font-weight="700">Answer</text>
+      <text x="341" y="136" fill="#dbeafe" font-size="12">Model output</text>
+    </g>
+    <g>
+      <rect x="464" y="68" width="190" height="112" rx="12" fill="#0f766e"/>
+      <text x="559" y="112" fill="#fff" font-size="15" font-weight="700">Held-out score</text>
+      <text x="559" y="136" fill="#ccfbf1" font-size="12">Gold stays hidden</text>
+    </g>
+    <g>
+      <rect x="682" y="68" width="190" height="112" rx="12" fill="#0f172a"/>
+      <text x="777" y="112" fill="#fff" font-size="15" font-weight="700">Grounded</text>
+      <text x="777" y="136" fill="#cbd5e1" font-size="12">Supported by the passage</text>
+    </g>
+  </g>
+</svg>

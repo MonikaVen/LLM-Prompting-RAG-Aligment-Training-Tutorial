@@ -24,7 +24,7 @@ QLoRA loads the frozen base model in 4-bit, then trains LoRA adapters on top. Th
 - RLHF ranks responses, trains a reward model, and updates the policy with reinforcement learning.
 - DPO optimizes preference pairs directly, without a separate reward model.
 
-This notebook uses supervised QLoRA on ViGGO. It does not run RLHF or DPO.
+This notebook uses supervised QLoRA on ViGGO. A short DPO update is in [Preference alignment](09-preference.md).
 
 Papers:
 

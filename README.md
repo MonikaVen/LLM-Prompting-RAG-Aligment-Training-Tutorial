@@ -2,7 +2,7 @@
 
 ![Prompting and finetuning an open-source LLM](assets/title-slide.jpg)
 
-A hands-on tutorial for prompting an LLM, adding retrieval, aligning a model with QLoRA, inspecting a fully open training stack, building a small agent, and running reasoning and planning procedures.
+A hands-on tutorial for prompting an LLM, adding retrieval, aligning a model with QLoRA, inspecting a fully open training stack, building a small agent, and running reasoning, planning, evaluation, preference alignment, and an agent loop.
 
 The repository name keeps the original spelling `Aligment`. The notebooks below are the current files.
 
@@ -10,7 +10,7 @@ The repository name keeps the original spelling `Aligment`. The notebooks below 
 
 ![Tutorial learning path](assets/learning-path.svg)
 
-Work through the notebooks in order. Notebooks 0, 6, and 7 run on CPU. Notebooks 1-4 need a GPU. Notebook 5 needs an OpenAI API key.
+Work through the notebooks in order. Notebooks 0 and 6-10 run on CPU. Notebooks 1-4 need a GPU. Notebook 5 needs an OpenAI API key.
 
 | Step | Notebook | What you do | Needs |
 | --- | --- | --- | --- |
@@ -22,6 +22,9 @@ Work through the notebooks in order. Notebooks 0, 6, and 7 run on CPU. Notebooks
 | 5 | [5-Agentic-AI.ipynb](5-Agentic-AI.ipynb) | Route a question over one paper to summary or retrieval | `OPENAI_API_KEY` |
 | 6 | [6-Reasoning-Algorithms.ipynb](6-Reasoning-Algorithms.ipynb) | Compare belief update, voting, tree search, and verification | CPU |
 | 7 | [7-Planning-Algorithms.ipynb](7-Planning-Algorithms.ipynb) | Run A*, MCTS, HTN planning, and replanning | CPU |
+| 8 | [8-Generation-And-Evaluation.ipynb](8-Generation-And-Evaluation.ipynb) | Change generation settings, score held-out questions, and check grounded answers | CPU |
+| 9 | [9-Preference-Alignment.ipynb](9-Preference-Alignment.ipynb) | Raise a preference margin with a short DPO update | CPU |
+| 10 | [10-Agent-Loop.ipynb](10-Agent-Loop.ipynb) | Check tool calls, keep memory, and stop on a budget | CPU |
 
 Open a notebook in Colab from the badge at the top of that notebook. Use a GPU runtime for notebooks 1 through 4.
 
@@ -73,6 +76,9 @@ Copy `.env.example` to `.env` if you want local environment variables.
 | 5 | Set `OPENAI_API_KEY` in the environment, `.env`, or Colab secrets. |
 | 6 | Downloads `Qwen/Qwen2.5-0.5B-Instruct`. The gold answer is used only in the grade cell. |
 | 7 | No model and no API key. |
+| 8 | Downloads `Qwen/Qwen2.5-0.5B-Instruct`. Gold answers are used only in the score cell. |
+| 9 | Downloads `Qwen/Qwen2.5-0.5B-Instruct` and trains a LoRA adapter for 6 steps. |
+| 10 | No model and no API key. |
 | Colab | The first code cell installs the latest packages into the running kernel with uv. An existing torch build is kept. |
 
 ## Slides and background

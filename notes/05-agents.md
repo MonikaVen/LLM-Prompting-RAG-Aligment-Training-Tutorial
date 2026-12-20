@@ -13,6 +13,6 @@ The router has two tools:
 
 `LLMSingleSelector` picks the tool. The notebook asks three questions, including one in Lithuanian, so you can see the chosen route and the answer.
 
-This notebook needs `OPENAI_API_KEY`. It does not load a local GPU model.
+This notebook needs `OPENAI_API_KEY`. It does not load a local GPU model. The router chooses one tool and stops. The later [agent loop](10-agent-loop.md) checks a tool schema, stores memory, and stops on a budget.
 
 Next: [Reasoning algorithms](06-reasoning.md)
