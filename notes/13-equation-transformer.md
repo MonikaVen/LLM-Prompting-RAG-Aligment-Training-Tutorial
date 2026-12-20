@@ -22,8 +22,29 @@ The untrained model prints answers that do not match the gold values. Training u
 
 After training, the notebook reads every held-out equation and counts exact matches. On the CPU run, the held-out score was `813/896`. Sample equations `9-4=` and `50+50=` matched. `12+34=` and `6*7=` missed. The held-out score is the check.
 
-The last cell confirms that future attention is `0.0`. The answer position can attend only to characters already written.
+The attention cell confirms that future attention is `0.0`. The answer position can attend only to characters already written.
 
-Paper: https://arxiv.org/abs/1706.03762
+## Deep learning layers
+
+The notebook then prints the deep learning layers and their parameter counts. On the CPU run the layers were:
+
+- token embedding: `1024`
+- position embedding: `768`
+- each of 3 blocks: causal attention `16384` and feed-forward `33088`
+- final layer norm: `128`
+- output head: `1024`
+- total parameters: `152128`
+
+## Last training option: math dataset
+
+The last training option downloads the DeepMind arithmetic parquet for `arithmetic__add_or_sub`. It keeps bare non-negative addition and subtraction equations that fit in 12 characters. The public file has `3960419` rows. The kept set has `2272` unique equations. Every 10th kept equation is held out, which leaves `2044` training equations and `228` held-out equations.
+
+A new copy of the same deep learning layers trains for 4000 steps on those equations. On the CPU run, the math loss fell from `2.8979` to `0.6421`. The math held-out score was `56/228`. The misses were often one digit away from the gold answer. This public subset is sparse, so that score is lower than the `813/896` score on the dense generated equations.
+
+Dataset: https://huggingface.co/datasets/donoway/deepmind-math-arithmetic
+
+Math paper: https://arxiv.org/abs/1904.01557
+
+Transformer paper: https://arxiv.org/abs/1706.03762
 
 Next: back to the [introduction](../Introduction.md)

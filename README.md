@@ -27,7 +27,7 @@ Work through the notebooks in order. Notebooks 0 and 6-13 run on CPU. Notebooks 
 | 10 | [10-Agent-Loop.ipynb](10-Agent-Loop.ipynb) | Check tool calls, keep memory, and stop on a budget | CPU |
 | 11 | [11-Structured-Tool-Calls.ipynb](11-Structured-Tool-Calls.ipynb) | Parse model JSON, run a written tool call, and reject a missing source | CPU |
 | 12 | [12-Confirmation-And-Retry.ipynb](12-Confirmation-And-Retry.ipynb) | Hold a send until it is confirmed, then retry one tool error | CPU |
-| 13 | [13-Equation-Transformer.ipynb](13-Equation-Transformer.ipynb) | Write a transformer and train it to read mathematical equations | CPU |
+| 13 | [13-Equation-Transformer.ipynb](13-Equation-Transformer.ipynb) | Write a transformer, print its deep learning layers, and train it on equations and a math dataset | CPU |
 
 Open a notebook in Colab from the badge at the top of that notebook. Use a GPU runtime for notebooks 1 through 4.
 
